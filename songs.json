@@ -1,5 +1,59 @@
 [
   {
+    "id": "4289a5e1-8032-81cd-870a-c80aba73260c",
+    "title": "Closer",
+    "no": 312,
+    "originalNo": 176,
+    "release": "2026/11/28",
+    "spotify": "https://open.spotify.com/track/2Y0PeypB8lMAZo4cbpqUpZ",
+    "apple": "https://music.apple.com/jp/song/6837295978",
+    "official": [],
+    "music": [
+      "宇多田ヒカル"
+    ],
+    "lyrics": [
+      "宇多田ヒカル"
+    ],
+    "arrangement": [
+      "宇多田ヒカル",
+      "Pat Alvarez"
+    ],
+    "other": [],
+    "musicianChorus": [
+      "Hikaru Utada"
+    ],
+    "mix": [
+      "Steve Fitzmaurice"
+    ],
+    "mastering": [
+      "Randy Merrill"
+    ],
+    "movieDirector": [],
+    "choreographer": [],
+    "disc": [],
+    "discType": [],
+    "bdDvdFormat": [],
+    "live": [],
+    "tag": [
+      "表題・リード",
+      "ストリーミング"
+    ],
+    "tieup": [],
+    "solo": [],
+    "unit": [],
+    "youtube": [
+      {
+        "title": "SixTONES – Closer",
+        "url": "https://www.youtube.com/watch?v=NWj18SzBAPI",
+        "tag": [
+          "Music Video"
+        ]
+      }
+    ],
+    "link": [],
+    "linkIds": []
+  },
+  {
     "id": "4239a5e1-8032-80af-8299-c0641a789892",
     "title": "NEW ERA -TV edit-",
     "no": 27,
@@ -289,7 +343,8 @@
     "movieDirector": [],
     "choreographer": [],
     "disc": [
-      "Stargaze"
+      "Stargaze",
+      "Single Collection -inSTrumentals-"
     ],
     "discType": [
       "Stargaze - 通常盤",
@@ -335,7 +390,8 @@
     "movieDirector": [],
     "choreographer": [],
     "disc": [
-      "BOYZ"
+      "BOYZ",
+      "Single Collection -inSTrumentals-"
     ],
     "discType": [
       "BOYZ - 通常盤",
@@ -381,7 +437,8 @@
     "movieDirector": [],
     "choreographer": [],
     "disc": [
-      "バリア"
+      "バリア",
+      "Single Collection -inSTrumentals-"
     ],
     "discType": [
       "バリア - 通常盤",
@@ -428,7 +485,8 @@
     "movieDirector": [],
     "choreographer": [],
     "disc": [
-      "GONG/ここに帰ってきて"
+      "GONG/ここに帰ってきて",
+      "Single Collection -inSTrumentals-"
     ],
     "discType": [
       "GONG/ここに帰ってきて - 通常盤",
@@ -474,7 +532,8 @@
     "movieDirector": [],
     "choreographer": [],
     "disc": [
-      "GONG/ここに帰ってきて"
+      "GONG/ここに帰ってきて",
+      "Single Collection -inSTrumentals-"
     ],
     "discType": [
       "GONG/ここに帰ってきて - 通常盤",
@@ -520,7 +579,8 @@
     "movieDirector": [],
     "choreographer": [],
     "disc": [
-      "音色"
+      "音色",
+      "Single Collection -inSTrumentals-"
     ],
     "discType": [
       "音色 - 通常盤",
@@ -566,7 +626,8 @@
     "movieDirector": [],
     "choreographer": [],
     "disc": [
-      "CREAK"
+      "CREAK",
+      "Single Collection -inSTrumentals-"
     ],
     "discType": [
       "CREAK - 通常盤",
@@ -612,7 +673,8 @@
     "movieDirector": [],
     "choreographer": [],
     "disc": [
-      "こっから"
+      "こっから",
+      "Single Collection -inSTrumentals-"
     ],
     "discType": [
       "こっから - 通常盤",
@@ -658,7 +720,8 @@
     "movieDirector": [],
     "choreographer": [],
     "disc": [
-      "ABARERO"
+      "ABARERO",
+      "Single Collection -inSTrumentals-"
     ],
     "discType": [
       "ABARERO - 通常盤",
@@ -704,7 +767,8 @@
     "movieDirector": [],
     "choreographer": [],
     "disc": [
-      "Good Luck!/ふたり"
+      "Good Luck!/ふたり",
+      "Single Collection -inSTrumentals-"
     ],
     "discType": [
       "Good Luck!/ふたり - 通常盤",
@@ -750,7 +814,8 @@
     "movieDirector": [],
     "choreographer": [],
     "disc": [
-      "Good Luck!/ふたり"
+      "Good Luck!/ふたり",
+      "Single Collection -inSTrumentals-"
     ],
     "discType": [
       "Good Luck!/ふたり - 通常盤",
@@ -796,7 +861,8 @@
     "movieDirector": [],
     "choreographer": [],
     "disc": [
-      "わたし"
+      "わたし",
+      "Single Collection -inSTrumentals-"
     ],
     "discType": [
       "わたし - 通常盤",
@@ -842,7 +908,8 @@
     "movieDirector": [],
     "choreographer": [],
     "disc": [
-      "共鳴"
+      "共鳴",
+      "Single Collection -inSTrumentals-"
     ],
     "discType": [
       "共鳴 - 通常盤",
@@ -888,7 +955,8 @@
     "movieDirector": [],
     "choreographer": [],
     "disc": [
-      "マスカラ"
+      "マスカラ",
+      "Single Collection -inSTrumentals-"
     ],
     "discType": [
       "マスカラ - 初回盤A",
@@ -979,7 +1047,8 @@
     "movieDirector": [],
     "choreographer": [],
     "disc": [
-      "僕が僕じゃないみたいだ"
+      "僕が僕じゃないみたいだ",
+      "Single Collection -inSTrumentals-"
     ],
     "discType": [
       "僕が僕じゃないみたいだ - 通常盤",
@@ -1025,7 +1094,8 @@
     "movieDirector": [],
     "choreographer": [],
     "disc": [
-      "NEW ERA"
+      "NEW ERA",
+      "Single Collection -inSTrumentals-"
     ],
     "discType": [
       "NEW ERA - 通常盤",
@@ -1071,7 +1141,8 @@
     "movieDirector": [],
     "choreographer": [],
     "disc": [
-      "NAVIGATOR"
+      "NAVIGATOR",
+      "Single Collection -inSTrumentals-"
     ],
     "discType": [
       "Single Collection -inSTrumentals-"
@@ -1112,7 +1183,8 @@
     "movieDirector": [],
     "choreographer": [],
     "disc": [
-      "Imitation Rain"
+      "Imitation Rain",
+      "Single Collection -inSTrumentals-"
     ],
     "discType": [
       "Imitation Rain - 通常盤",
@@ -3540,7 +3612,9 @@
       "Dance Forever/マイオンリー - 通常盤"
     ],
     "bdDvdFormat": [],
-    "live": [],
+    "live": [
+      "MILESixTONES（スタジアムツアー）"
+    ],
     "tag": [
       "ストリーミング"
     ],
@@ -3600,7 +3674,9 @@
       "Dance Forever/マイオンリー - 通常盤"
     ],
     "bdDvdFormat": [],
-    "live": [],
+    "live": [
+      "MILESixTONES（スタジアムツアー）"
+    ],
     "tag": [
       "ストリーミング"
     ],
@@ -3787,7 +3863,8 @@
     ],
     "disc": [
       "Dance Forever/マイオンリー",
-      "スト夏の思い出2026"
+      "スト夏の思い出2026",
+      "LOVE SONG EP -マイオンリー-"
     ],
     "discType": [
       "Dance Forever/マイオンリー - 形態共通",
@@ -3795,7 +3872,9 @@
       "LOVE SONG EP -マイオンリー-"
     ],
     "bdDvdFormat": [],
-    "live": [],
+    "live": [
+      "MILESixTONES（スタジアムツアー）"
+    ],
     "tag": [
       "表題・リード",
       "ストリーミング"
@@ -3892,7 +3971,9 @@
       "スト夏の思い出2026"
     ],
     "bdDvdFormat": [],
-    "live": [],
+    "live": [
+      "MILESixTONES（スタジアムツアー）"
+    ],
     "tag": [
       "表題・リード",
       "ストリーミング"
@@ -4023,7 +4104,8 @@
     "choreographer": [],
     "disc": [
       "一秒/Rebellion",
-      "スト夏の思い出2026"
+      "スト夏の思い出2026",
+      "LOVE SONG EP -マイオンリー-"
     ],
     "discType": [
       "一秒/Rebellion - 通常盤",
@@ -4034,7 +4116,8 @@
       "MILESixTONES-通常盤のみ"
     ],
     "live": [
-      "MILESixTONES"
+      "MILESixTONES",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "ストリーミング"
@@ -4090,7 +4173,9 @@
       "一秒/Rebellion - 通常盤"
     ],
     "bdDvdFormat": [],
-    "live": [],
+    "live": [
+      "MILESixTONES（スタジアムツアー）"
+    ],
     "tag": [
       "ストリーミング"
     ],
@@ -4264,7 +4349,8 @@
       "MILESixTONES-形態共通"
     ],
     "live": [
-      "MILESixTONES"
+      "MILESixTONES",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "表題・リード",
@@ -4540,7 +4626,8 @@
       "MILESixTONES-形態共通"
     ],
     "live": [
-      "MILESixTONES"
+      "MILESixTONES",
+      "TrackONE -IMPACT-"
     ],
     "tag": [
       "Cover",
@@ -4652,7 +4739,8 @@
       "MILESixTONES-形態共通"
     ],
     "live": [
-      "MILESixTONES"
+      "MILESixTONES",
+      "TrackONE -IMPACT-"
     ],
     "tag": [
       "Cover",
@@ -4705,7 +4793,8 @@
       "MILESixTONES-通常盤のみ"
     ],
     "live": [
-      "MILESixTONES"
+      "MILESixTONES",
+      "TrackONE -IMPACT-"
     ],
     "tag": [
       "Cover",
@@ -4811,7 +4900,8 @@
       "MILESixTONES-形態共通"
     ],
     "live": [
-      "MILESixTONES"
+      "MILESixTONES",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "ストリーミング"
@@ -4876,7 +4966,9 @@
       "MILESixTONES -Best Tracks- - 通常盤"
     ],
     "bdDvdFormat": [],
-    "live": [],
+    "live": [
+      "MILESixTONES（スタジアムツアー）"
+    ],
     "tag": [
       "ストリーミング"
     ],
@@ -4934,7 +5026,9 @@
       "MILESixTONES -Best Tracks- - 通常盤"
     ],
     "bdDvdFormat": [],
-    "live": [],
+    "live": [
+      "MILESixTONES（スタジアムツアー）"
+    ],
     "tag": [
       "ストリーミング"
     ],
@@ -5118,7 +5212,9 @@
       "MILESixTONES -Best Tracks- - 通常盤"
     ],
     "bdDvdFormat": [],
-    "live": [],
+    "live": [
+      "MILESixTONES（スタジアムツアー）"
+    ],
     "tag": [
       "ストリーミング"
     ],
@@ -5527,7 +5623,8 @@
     "choreographer": [],
     "disc": [
       "Stargaze",
-      "MILESixTONES -Best Tracks-"
+      "MILESixTONES -Best Tracks-",
+      "Single Collection"
     ],
     "discType": [
       "Stargaze - 形態共通",
@@ -6291,7 +6388,8 @@
     "choreographer": [],
     "disc": [
       "BOYZ",
-      "MILESixTONES -Best Tracks-"
+      "MILESixTONES -Best Tracks-",
+      "Single Collection"
     ],
     "discType": [
       "BOYZ - 形態共通",
@@ -7653,7 +7751,9 @@
       "バリア - 初回盤"
     ],
     "bdDvdFormat": [],
-    "live": [],
+    "live": [
+      "MILESixTONES（スタジアムツアー）"
+    ],
     "tag": [
       "ストリーミング"
     ],
@@ -7715,7 +7815,9 @@
     ],
     "disc": [
       "バリア",
-      "MILESixTONES -Best Tracks-"
+      "MILESixTONES -Best Tracks-",
+      "Single Collection",
+      "LOVE SONG EP -マイオンリー-"
     ],
     "discType": [
       "バリア - 形態共通",
@@ -7962,7 +8064,8 @@
       "YOUNG OLD-形態共通"
     ],
     "live": [
-      "YOUNG OLD"
+      "YOUNG OLD",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "ストリーミング"
@@ -8350,7 +8453,8 @@
       "YOUNG OLD-形態共通"
     ],
     "live": [
-      "YOUNG OLD"
+      "YOUNG OLD",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "ストリーミング"
@@ -8803,7 +8907,8 @@
     ],
     "live": [
       "SUMMER SONIC 2025",
-      "YOUNG OLD"
+      "YOUNG OLD",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "ストリーミング"
@@ -8879,7 +8984,8 @@
       "YOUNG OLD-形態共通"
     ],
     "live": [
-      "YOUNG OLD"
+      "YOUNG OLD",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "ストリーミング"
@@ -9456,7 +9562,8 @@
     "disc": [
       "GONG/ここに帰ってきて",
       "GOLD",
-      "MILESixTONES -Best Tracks-"
+      "MILESixTONES -Best Tracks-",
+      "Single Collection"
     ],
     "discType": [
       "GONG/ここに帰ってきて - 形態共通",
@@ -9575,7 +9682,8 @@
     "disc": [
       "GONG/ここに帰ってきて",
       "GOLD",
-      "MILESixTONES -Best Tracks-"
+      "MILESixTONES -Best Tracks-",
+      "Single Collection"
     ],
     "discType": [
       "GONG/ここに帰ってきて - 形態共通",
@@ -9776,7 +9884,9 @@
       "音色 - 通常盤"
     ],
     "bdDvdFormat": [],
-    "live": [],
+    "live": [
+      "MILESixTONES（スタジアムツアー）"
+    ],
     "tag": [
       "ストリーミング"
     ],
@@ -10239,7 +10349,8 @@
     "disc": [
       "音色",
       "GOLD",
-      "MILESixTONES -Best Tracks-"
+      "MILESixTONES -Best Tracks-",
+      "Single Collection"
     ],
     "discType": [
       "音色 - 形態共通",
@@ -10652,7 +10763,8 @@
       "VVS-形態共通"
     ],
     "live": [
-      "VVS"
+      "VVS",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "Unit",
@@ -11125,7 +11237,8 @@
       "COUNTDOWN JAPAN 24/25",
       "SUMMER SONIC 2025",
       "CANNON BALL 2025",
-      "YOUNG OLD"
+      "YOUNG OLD",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "ストリーミング"
@@ -11196,7 +11309,8 @@
     "live": [
       "VVS",
       "YOUNG OLD",
-      "MILESixTONES"
+      "MILESixTONES",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "ストリーミング"
@@ -11416,7 +11530,8 @@
       "ごぶごぶフェス",
       "Talking Rock! FES. 2024",
       "COUNTDOWN JAPAN 24/25",
-      "COUNTDOWN JAPAN 25/26"
+      "COUNTDOWN JAPAN 25/26",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "表題・リード",
@@ -12209,7 +12324,8 @@
     "disc": [
       "CREAK",
       "THE VIBES",
-      "MILESixTONES -Best Tracks-"
+      "MILESixTONES -Best Tracks-",
+      "Single Collection"
     ],
     "discType": [
       "CREAK - 形態共通",
@@ -12327,7 +12443,8 @@
       "VVS",
       "ごぶごぶフェス",
       "Talking Rock! FES. 2024",
-      "COUNTDOWN JAPAN 24/25"
+      "COUNTDOWN JAPAN 24/25",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "Rearrange",
@@ -12680,7 +12797,8 @@
       "こっから",
       "THE VIBES",
       "MILESixTONES -Best Tracks-",
-      "スト夏の思い出2026"
+      "スト夏の思い出2026",
+      "Single Collection"
     ],
     "discType": [
       "こっから - 形態共通",
@@ -12706,7 +12824,8 @@
       "CANNON BALL 2025",
       "YOUNG OLD",
       "COUNTDOWN JAPAN 25/26",
-      "MILESixTONES"
+      "MILESixTONES",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "表題・リード",
@@ -13200,7 +13319,8 @@
       "慣声の法則 in DOME-形態共通"
     ],
     "live": [
-      "慣声の法則 in DOME"
+      "慣声の法則 in DOME",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "ストリーミング"
@@ -13385,7 +13505,8 @@
     "disc": [
       "ABARERO",
       "THE VIBES",
-      "MILESixTONES -Best Tracks-"
+      "MILESixTONES -Best Tracks-",
+      "Single Collection"
     ],
     "discType": [
       "ABARERO - 形態共通",
@@ -14073,7 +14194,8 @@
       "VVS-形態共通"
     ],
     "live": [
-      "VVS"
+      "VVS",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "ストリーミング"
@@ -15047,7 +15169,8 @@
     "disc": [
       "Good Luck!/ふたり",
       "声",
-      "MILESixTONES -Best Tracks-"
+      "MILESixTONES -Best Tracks-",
+      "Single Collection"
     ],
     "discType": [
       "Good Luck!/ふたり - 形態共通",
@@ -15172,7 +15295,8 @@
     "disc": [
       "Good Luck!/ふたり",
       "声",
-      "MILESixTONES -Best Tracks-"
+      "MILESixTONES -Best Tracks-",
+      "Single Collection"
     ],
     "discType": [
       "Good Luck!/ふたり - 形態共通",
@@ -15793,7 +15917,8 @@
     "disc": [
       "わたし",
       "声",
-      "MILESixTONES -Best Tracks-"
+      "MILESixTONES -Best Tracks-",
+      "Single Collection"
     ],
     "discType": [
       "わたし - 形態共通",
@@ -16125,7 +16250,8 @@
       "SUMMER SONIC 2025",
       "CANNON BALL 2025",
       "YOUNG OLD",
-      "COUNTDOWN JAPAN 25/26"
+      "COUNTDOWN JAPAN 25/26",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "ストリーミング"
@@ -16200,7 +16326,8 @@
     "disc": [
       "共鳴",
       "声",
-      "MILESixTONES -Best Tracks-"
+      "MILESixTONES -Best Tracks-",
+      "Single Collection"
     ],
     "discType": [
       "共鳴 - 形態共通",
@@ -16975,7 +17102,8 @@
       "CANNON BALL 2025",
       "YOUNG OLD",
       "COUNTDOWN JAPAN 25/26",
-      "MILESixTONES"
+      "MILESixTONES",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "ストリーミング"
@@ -18058,7 +18186,9 @@
     "disc": [
       "マスカラ",
       "CITY",
-      "MILESixTONES -Best Tracks-"
+      "MILESixTONES -Best Tracks-",
+      "Single Collection",
+      "LOVE SONG EP -マイオンリー-"
     ],
     "discType": [
       "マスカラ - 形態共通",
@@ -18245,7 +18375,8 @@
     "movieDirector": [],
     "choreographer": [],
     "disc": [
-      "僕が僕じゃないみたいだ"
+      "僕が僕じゃないみたいだ",
+      "LOVE SONG EP -マイオンリー-"
     ],
     "discType": [
       "僕が僕じゃないみたいだ - 通常盤",
@@ -18257,7 +18388,8 @@
     "live": [
       "on eST",
       "VVS",
-      "MTV Unplugged: SixTONES"
+      "MTV Unplugged: SixTONES",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "ストリーミング"
@@ -18389,7 +18521,8 @@
     ],
     "choreographer": [],
     "disc": [
-      "僕が僕じゃないみたいだ"
+      "僕が僕じゃないみたいだ",
+      "LOVE SONG EP -マイオンリー-"
     ],
     "discType": [
       "僕が僕じゃないみたいだ - 初回盤A",
@@ -18501,7 +18634,8 @@
     "disc": [
       "僕が僕じゃないみたいだ",
       "CITY",
-      "MILESixTONES -Best Tracks-"
+      "MILESixTONES -Best Tracks-",
+      "Single Collection"
     ],
     "discType": [
       "僕が僕じゃないみたいだ - 形態共通",
@@ -19262,7 +19396,8 @@
       "ごぶごぶフェス",
       "Talking Rock! FES. 2024",
       "COUNTDOWN JAPAN 24/25",
-      "MILESixTONES"
+      "MILESixTONES",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "ストリーミング"
@@ -19359,7 +19494,8 @@
       "on eST",
       "慣声の法則",
       "慣声の法則 in DOME",
-      "YOUNG OLD"
+      "YOUNG OLD",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "ストリーミング"
@@ -19507,7 +19643,8 @@
       "慣声の法則",
       "慣声の法則 in DOME",
       "ごぶごぶフェス",
-      "YOUNG OLD"
+      "YOUNG OLD",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "ストリーミング"
@@ -19933,7 +20070,8 @@
     "disc": [
       "NEW ERA",
       "1ST",
-      "MILESixTONES -Best Tracks-"
+      "MILESixTONES -Best Tracks-",
+      "Single Collection"
     ],
     "discType": [
       "NEW ERA - 形態共通",
@@ -20193,7 +20331,8 @@
     "disc": [
       "NAVIGATOR",
       "1ST",
-      "MILESixTONES -Best Tracks-"
+      "MILESixTONES -Best Tracks-",
+      "Single Collection"
     ],
     "discType": [
       "NAVIGATOR - 形態共通",
@@ -20524,7 +20663,8 @@
     "disc": [
       "Imitation Rain",
       "1ST",
-      "MILESixTONES -Best Tracks-"
+      "MILESixTONES -Best Tracks-",
+      "Single Collection"
     ],
     "discType": [
       "Imitation Rain - 形態共通",
@@ -20962,7 +21102,9 @@
     "discType": [
       "NAVIGATOR - 初回盤"
     ],
-    "bdDvdFormat": [],
+    "bdDvdFormat": [
+      "MILESixTONES-通常盤のみ"
+    ],
     "live": [
       "Rough \"xxxxxx”",
       "TrackONE -IMPACT-",
@@ -21672,7 +21814,8 @@
     "bdDvdFormat": [],
     "live": [
       "TrackONE -IMPACT-",
-      "CHANGE THE ERA -201ix-"
+      "CHANGE THE ERA -201ix-",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "ジュニア",
@@ -21760,7 +21903,8 @@
       "慣声の法則 in DOME",
       "VVS",
       "CHANGE THE ERA -201ix-",
-      "MILESixTONES"
+      "MILESixTONES",
+      "MILESixTONES（スタジアムツアー）"
     ],
     "tag": [
       "ジュニア",
