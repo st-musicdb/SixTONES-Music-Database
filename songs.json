@@ -1,5 +1,54 @@
 [
   {
+    "id": "4329a5e1-8032-81d9-9693-d94fa7d58a5f",
+    "title": "バディーズ",
+    "no": 313,
+    "originalNo": 177,
+    "release": "2026/12/10",
+    "spotify": "https://open.spotify.com/intl-ja/track/4UtXKlLiT9lJfdVa6UVFnZ?si=d2a0a02318364f33",
+    "apple": "https://music.apple.com/jp/song/%E3%83%90%E3%83%87%E3%82%A3%E3%83%BC%E3%82%BA/6843991874",
+    "official": [],
+    "music": [
+      "idom",
+      "Yoichiro Nomura"
+    ],
+    "lyrics": [
+      "idom"
+    ],
+    "arrangement": [
+      "Naoki Itai",
+      "Yoichiro Nomura"
+    ],
+    "other": [],
+    "musicianChorus": [
+      "Kyohei Ariga",
+      "Sakurai Rock",
+      "Nao Nishimura",
+      "Yusuke Nakano",
+      "Machi Okabe"
+    ],
+    "mix": [],
+    "mastering": [
+      "Hiromichi \"Tucky\" Takiguchi"
+    ],
+    "movieDirector": [],
+    "choreographer": [],
+    "disc": [],
+    "discType": [],
+    "bdDvdFormat": [],
+    "live": [],
+    "tag": [
+      "表題・リード",
+      "ストリーミング"
+    ],
+    "tieup": [],
+    "solo": [],
+    "unit": [],
+    "youtube": [],
+    "link": [],
+    "linkIds": []
+  },
+  {
     "id": "4289a5e1-8032-81cd-870a-c80aba73260c",
     "title": "Closer",
     "no": 312,
@@ -1250,7 +1299,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -1310,7 +1360,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -1370,7 +1421,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -1422,19 +1474,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
     "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      },
       {
         "title": "SixTONES –「HANDS UP」from LIVE DVD/BD「MILESixTONES」(2026.3.26 YOKOHAMA ARENA)",
         "url": "https://www.youtube.com/watch?v=KrgcyR1ySmE",
@@ -1481,20 +1527,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "こっから"
     ],
@@ -1533,20 +1572,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "この星のHIKARI"
     ],
@@ -1585,19 +1617,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
     "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      },
       {
         "title": "SixTONES – 「Stargaze」from LIVE DVD/BD「MILESixTONES」(2026.3.26 YOKOHAMA ARENA)",
         "url": "https://www.youtube.com/watch?v=yGnjx6PPMZw",
@@ -1644,20 +1670,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "Amazing!!!!!!"
     ],
@@ -1696,20 +1715,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "Jungle"
     ],
@@ -1748,20 +1760,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "RAM-PAM-PAM"
     ],
@@ -1800,20 +1805,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "IN THE STORM"
     ],
@@ -1852,20 +1850,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "ABARERO"
     ],
@@ -1904,20 +1895,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "Outrageous"
     ],
@@ -1956,20 +1940,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "DON-DON-DON"
     ],
@@ -2008,19 +1985,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
     "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      },
       {
         "title": "SixTONES –「S.I.X」from LIVE DVD/BD「MILESixTONES」(2026.3.26 YOKOHAMA ARENA)",
         "url": "https://www.youtube.com/watch?v=ifgm1p40dB8",
@@ -2067,19 +2038,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
     "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      },
       {
         "title": "SixTONES –「Shine with U」from LIVE DVD/BD「MILESixTONES」(2026.3.26 YOKOHAMA ARENA)",
         "url": "https://www.youtube.com/watch?v=RaveH8rwqoo",
@@ -2126,20 +2091,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "PARTY PEOPLE"
     ],
@@ -2178,20 +2136,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "\"Laugh\" In the LIFE"
     ],
@@ -2230,20 +2181,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "TOP SECRET"
     ],
@@ -2282,20 +2226,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "CREAK"
     ],
@@ -2334,20 +2271,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "Violet (Prod. by Taiga Kyomoto)"
     ],
@@ -2386,19 +2316,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
     "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      },
       {
         "title": "SixTONES –「Rebellion」from LIVE TOUR 2026「MILESixTONES」LaLa arena TOKYO-BAY",
         "url": "https://www.youtube.com/watch?v=IBUAe3v9gjY",
@@ -2445,19 +2369,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
     "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      },
       {
         "title": "SixTONES –「一秒」from LIVE TOUR 2026「MILESixTONES」LaLa arena TOKYO-BAY",
         "url": "https://www.youtube.com/watch?v=IpJtFH90Qvc",
@@ -2504,20 +2422,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "NEW WORLD"
     ],
@@ -2556,20 +2467,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "音色"
     ],
@@ -2608,20 +2512,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "BOYZ"
     ],
@@ -2660,20 +2557,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "バリア"
     ],
@@ -2712,20 +2602,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "Good Luck!"
     ],
@@ -2764,20 +2647,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "ふたり"
     ],
@@ -2816,20 +2692,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "ここに帰ってきて"
     ],
@@ -2868,20 +2737,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "GONG"
     ],
@@ -2920,20 +2782,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "NEW ERA"
     ],
@@ -2972,20 +2827,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "僕が僕じゃないみたいだ"
     ],
@@ -3024,20 +2872,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "共鳴"
     ],
@@ -3076,20 +2917,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "マスカラ"
     ],
@@ -3128,20 +2962,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "わたし"
     ],
@@ -3180,20 +3007,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "NAVIGATOR"
     ],
@@ -3232,19 +3052,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
     "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      },
       {
         "title": "SixTONES –「Battery」from LIVE DVD/BD「MILESixTONES」(2026.3.26 YOKOHAMA ARENA)",
         "url": "https://www.youtube.com/watch?v=W6abYxqfCPU",
@@ -3291,20 +3105,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "THE D-MOTION(KAT-TUN)"
     ],
@@ -3343,20 +3150,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "予知夢 (Prod. by Hokuto Matsumura)"
     ],
@@ -3395,20 +3195,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "WHIP THAT"
     ],
@@ -3447,20 +3240,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "Telephone"
     ],
@@ -3499,20 +3285,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "DRAMA"
     ],
@@ -3551,20 +3330,13 @@
     "tag": [
       "配信限定",
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [
-      {
-        "title": "SixTONES – 「MILESixTONES」LIVE DVD / Blu-ray digeST",
-        "url": "https://www.youtube.com/watch?v=Ic2Lw9k7mFg",
-        "tag": [
-          "BD/DVD digeST"
-        ]
-      }
-    ],
+    "youtube": [],
     "link": [
       "Imitation Rain"
     ],
@@ -3873,7 +3645,8 @@
     ],
     "bdDvdFormat": [],
     "live": [
-      "MILESixTONES（スタジアムツアー）"
+      "MILESixTONES（スタジアムツアー）",
+      "MTV VMAJ 2026"
     ],
     "tag": [
       "表題・リード",
@@ -3972,7 +3745,8 @@
     ],
     "bdDvdFormat": [],
     "live": [
-      "MILESixTONES（スタジアムツアー）"
+      "MILESixTONES（スタジアムツアー）",
+      "MTV VMAJ 2026"
     ],
     "tag": [
       "表題・リード",
@@ -4350,7 +4124,8 @@
     ],
     "live": [
       "MILESixTONES",
-      "MILESixTONES（スタジアムツアー）"
+      "MILESixTONES（スタジアムツアー）",
+      "MTV VMAJ 2026"
     ],
     "tag": [
       "表題・リード",
@@ -4360,6 +4135,12 @@
       {
         "name": "「ミラノ・コルティナ2026オリンピック」日本テレビ系2026アスリート応援ソング",
         "category": "CMほか",
+        "year": 2026,
+        "member": []
+      },
+      {
+        "name": "『HAWKS THE MOVIE 2026』主題歌",
+        "category": "映画",
         "year": 2026,
         "member": []
       }
@@ -5640,7 +5421,6 @@
       "MILESixTONES"
     ],
     "tag": [
-      "配信SG",
       "表題・リード",
       "ストリーミング"
     ],
@@ -6495,7 +6275,8 @@
     "tag": [
       "Other",
       "ストリーミング",
-      "Cover"
+      "Cover",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -6554,7 +6335,8 @@
     "tag": [
       "Other",
       "ストリーミング",
-      "Cover"
+      "Cover",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -6614,7 +6396,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -6678,7 +6461,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -6742,7 +6526,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -6806,7 +6591,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -6877,7 +6663,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -6941,7 +6728,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -7005,7 +6793,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -7069,7 +6858,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -7133,7 +6923,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -7197,7 +6988,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -7261,7 +7053,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -7325,7 +7118,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -7389,7 +7183,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -7453,7 +7248,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -7829,7 +7625,7 @@
       "MILESixTONES-形態共通"
     ],
     "live": [
-      "MTV VMAJ",
+      "MTV VMAJ 2025",
       "SUMMER SONIC 2025",
       "CANNON BALL 2025",
       "MILESixTONES"
@@ -9698,7 +9494,7 @@
     "live": [
       "Talking Rock! FES. 2024",
       "COUNTDOWN JAPAN 24/25",
-      "MTV VMAJ",
+      "MTV VMAJ 2025",
       "SUMMER SONIC 2025",
       "CANNON BALL 2025",
       "YOUNG OLD",
@@ -12819,7 +12615,7 @@
       "COUNTDOWN JAPAN 24/25",
       "りそなグループ B.LEAGUE ALL-STAR GAME WEEKEND 2025 IN FUNABASHI",
       "MTV Unplugged: SixTONES",
-      "MTV VMAJ",
+      "MTV VMAJ 2025",
       "SUMMER SONIC 2025",
       "CANNON BALL 2025",
       "YOUNG OLD",
@@ -15660,7 +15456,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -15713,7 +15510,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -15773,7 +15571,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -16183,7 +15982,16 @@
     "tag": [
       "ストリーミング"
     ],
-    "tieup": [],
+    "tieup": [
+      {
+        "name": "眼鏡市場「QRO」ブランドミューズ",
+        "category": "CMほか",
+        "year": 2026,
+        "member": [
+          "SixTONES"
+        ]
+      }
+    ],
     "solo": [],
     "unit": [],
     "youtube": [
@@ -20715,6 +20523,14 @@
         "name": "WEGO「WEGO×SixTONESコラボキャンペーン」CMソング",
         "category": "CMほか",
         "year": 2020,
+        "member": [
+          "SixTONES"
+        ]
+      },
+      {
+        "name": "ソニー『WF-1000XM6』CMソング",
+        "category": "CMほか",
+        "year": 2026,
         "member": [
           "SixTONES"
         ]
