@@ -44,7 +44,15 @@
     "tieup": [],
     "solo": [],
     "unit": [],
-    "youtube": [],
+    "youtube": [
+      {
+        "title": "SixTONES – バディーズ –STory movie–",
+        "url": "https://www.youtube.com/watch?v=MjsZNCn89OA",
+        "tag": [
+          "Other"
+        ]
+      }
+    ],
     "link": [],
     "linkIds": []
   },
