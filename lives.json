@@ -1,5 +1,18 @@
 [
   {
+    "name": "MTV VMAJ 2026",
+    "category": "フェスetc",
+    "periodStart": "2026-10-29",
+    "periodEnd": null,
+    "note": "",
+    "musicians": [],
+    "youtube": [],
+    "files": [],
+    "parentItem": null,
+    "subItems": [],
+    "bodyText": ""
+  },
+  {
     "name": "MILESixTONES（スタジアムツアー）-通常盤のみ",
     "category": null,
     "periodStart": null,
@@ -31,7 +44,18 @@
     "periodStart": "2026-09-19",
     "periodEnd": "2026-11-22",
     "note": "",
-    "musicians": [],
+    "musicians": [
+      "Naoki Itai",
+      "Kyohei Ariga",
+      "Hidehisa Sasaki",
+      "Sakurai Rock",
+      "Yuki Kishida",
+      "Ken Higeshiro",
+      "Yamato",
+      "MASAAKI SAITO",
+      "カンノケンタロウ",
+      "HiRAPARK"
+    ],
     "youtube": [],
     "files": [
       "https://www.sixtones.jp/assets/images/live/live_milesixtones.jpg"
@@ -41,7 +65,7 @@
       "MILESixTONES（スタジアムツアー）-形態共通",
       "MILESixTONES（スタジアムツアー）-通常盤のみ"
     ],
-    "bodyText": "9月19-20日（2公演）味の素スタジアム\n11月7-8日（2公演）ヤンマースタジアム長居\n11月21-22日（2公演）日産スタジアム"
+    "bodyText": "9月19-20日（2公演）味の素スタジアム\n11月7-8日（2公演）ヤンマースタジアム長居\n11月21-22日（2公演）日産スタジアム\n### Tour Band\nGt. Kyohei Ariga\nGt. Hidehisa Sasaki\nBa. Sakurai Rock\nDr. Ken Higeshiro\nKey./Band Master Yuki Kishida\nBand Arrange/Sound Produce Naoki Itai\nDJ Yamato\nヤンマースタジアム長居1日目Gt. カンノケンタロウ\n味の素スタジアム1日目,日産スタジアム2日目Ba. MASAAKI SAITO\n味の素スタジアム2日目DJ HiRAPARK"
   },
   {
     "name": "MILESixTONES-通常盤のみ",
@@ -285,7 +309,7 @@
     "bodyText": ""
   },
   {
-    "name": "MTV VMAJ",
+    "name": "MTV VMAJ 2025",
     "category": "フェスetc",
     "periodStart": "2025-03-19",
     "periodEnd": null,
