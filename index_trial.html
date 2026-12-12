@@ -697,15 +697,32 @@
   .nav-go .go-live    { border-left-color: #5fa873 !important; }
   .nav-go .go-youtube { border-left-color: #e2434f !important; }
   .nav-go .go-credit  { border-left-color: #4f8fd1 !important; }
-  /* SONGS の選んでいるタブは黄色 */
-  .songs-tabs .tab-btn.active {
-    background: #f0c14b !important; color: #1b1b1e !important; border-color: #f0c14b !important;
-  }
+  .nav-go .go-extra   { border-left-color: #f0c14b !important; }
+  .page-extra .tab-btn.active { background: #f0c14b !important; border-color: #f0c14b !important; color: #1b1b1e !important; }
   /* 各ページの選んでいるタブは INDEX と同じ色 */
   .page-disc .tab-btn.active    { background: #ec6fa0 !important; border-color: #ec6fa0 !important; color: #fff !important; }
   .page-live .tab-btn.active    { background: #5fa873 !important; border-color: #5fa873 !important; color: #fff !important; }
   .page-youtube .tab-btn.active { background: #e2434f !important; border-color: #e2434f !important; color: #fff !important; }
   .page-credit .tab-btn.active  { background: #4f8fd1 !important; border-color: #4f8fd1 !important; color: #fff !important; }
+  .body-head { display: inline-block; font-family: var(--mono); font-size: 12px; color: var(--text-muted); margin-top: 6px; }
+  /* Live: Blu-ray / DVD の形態ごとの見出し */
+  .type-group { margin-top: 14px; }
+  /* カレンダー */
+  .cal-today { border: 1px solid #f0c14b; background: #fdf6e0; border-radius: 2px; padding: 10px 14px; margin: 6px 0 18px; }
+  .cal-today-title { font-family: var(--mono); font-size: 12px; margin: 0 0 6px; }
+  .cal-today-row { display: flex; gap: 10px; font-size: 14px; padding: 2px 0; }
+  .cal-month { font-family: var(--mono); font-size: 12px; color: var(--text-muted); margin: 18px 0 6px; }
+  .cal-item { border-left: 4px solid var(--border); padding: 6px 0 6px 12px; margin-bottom: 6px; }
+  .cal-item.cal-release { border-left-color: #ec6fa0; }
+  .cal-item.cal-live { border-left-color: #5fa873; }
+  .cal-item.cal-fes { border-left-color: #8a8a8a; }
+  .cal-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; font-size: 15px; }
+  .cal-date { font-family: var(--mono); font-size: 12.5px; color: var(--text-muted); min-width: 8.5em; }
+  .cal-kids { margin-top: 4px; }
+  .cal-kid { display: flex; gap: 12px; font-size: 13.5px; padding: 2px 0; }
+  .cal-cancel { color: var(--text-muted); }
+  .cal-cancel .cal-name a, .cal-kid.cal-cancel span:last-child { text-decoration: line-through; }
+  .cal-flag { font-family: var(--mono); font-size: 11px; border: 1px solid var(--border); border-radius: 2px; padding: 0 4px; margin-right: 6px; text-decoration: none; display: inline-block; }
   .yt-mark { color: #e2434f; font-size: 11px; margin-right: 2px; }
   /* 曲のYouTube・Spotify・Apple Music ボタン: ▶ を付けて色分け（メンバーカラーから） */
   a.youtube::before, a.spotify::before, a.apple::before { content: '\25B6\FE0E'; font-size: 9px; margin-right: 5px; }
@@ -714,8 +731,8 @@
   a.apple   { background: #ec6fa0 !important; border-color: #ec6fa0 !important; color: #fff !important; }
   a.youtube:hover, a.spotify:hover, a.apple:hover { filter: brightness(0.9); }
   @media (max-width: 480px) {
-    .nav-go { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
-    .nav-go a { justify-content: center; padding: 6px 4px !important; font-size: 12.5px !important; }
+    .nav-go { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; }
+    .nav-go a { justify-content: center; padding: 6px 2px !important; font-size: 11.5px !important; letter-spacing: 0 !important; }
     .nav-go a::after { content: none; }
   }
   .nav-block-songs { padding: 12px 0 0; border-top: 1px solid var(--border); margin-top: 26px; }
@@ -863,6 +880,18 @@
       return tag.indexOf('配信限定') === -1 && tag.indexOf('ストリーミング') === -1;
     }
     return true; // all
+  }
+
+  // 配信もCDも無い曲（今は Mr.ズドン だけ）
+  function isNotOnCd(song) {
+    return isNotStreaming(song) && !(song.disc && song.disc.length) && !(song.discType && song.discType.length);
+  }
+  // 曲名の横のバッジ（ジュニア・配信限定・CD未収録）
+  function songBadges(song) {
+    const tag = song.tag || [];
+    return (tag.indexOf('ジュニア') !== -1 ? '<span class="junior-badge">ジュニア</span>' : '') +
+      (tag.indexOf('配信限定') !== -1 ? '<span class="junior-badge">配信限定</span>' : '') +
+      (isNotOnCd(song) ? '<span class="junior-badge">CD未収録</span>' : '');
   }
 
   function isNotStreaming(song) {
@@ -1137,8 +1166,7 @@
         '<div class="entry-body">' +
         '<div class="title-row">' +
           '<span class="title-group"><a class="title-link" href="' + songLink(song) + '">' + song.title + '</a>' +
-          (isJunior ? '<span class="junior-badge">ジュニア</span>' : '') +
-          (isDigitalOnly ? '<span class="junior-badge">配信限定</span>' : '') + '</span>' +
+          songBadges(song) + '</span>' +
           (streamLinks.length ? '<div class="stream-links">' + streamLinks.join('') + '</div>' : '') +
         '</div>' +
         (badgeLine ? '<div class="badge-row">' + badgeLine + '</div>' : '') +
@@ -1243,6 +1271,7 @@
             '<a class="go-live" href="#/lives">Live</a>' +
             '<a class="go-youtube" href="#/youtube/mv">YouTube</a>' +
             '<a class="go-credit" href="#/credits/song-writer">Credit</a>' +
+            '<a class="go-extra" href="#/extra/unperformed">Extra</a>' +
           '</nav>' +
         '</div>' +
         '<div class="nav-block nav-block-songs">' +
@@ -1381,9 +1410,30 @@
     const musiciansHtml = live && live.musicians && live.musicians.length ? live.musicians.join('・') : null;
     const noteHtml = live && live.note ? live.note : null;
     const bodyHtml = live && live.bodyText
-      ? '<div class="detail-section"><div class="detail-value" style="white-space:pre-line">' + live.bodyText + '</div></div>'
+      ? '<div class="detail-section"><div class="detail-value" style="white-space:pre-line">' + live.bodyText.replace(/^#{1,3}\s+(.*)$/gm, '<span class="body-head">$1</span>') + '</div></div>'
       : '';
     const ytList = renderYoutubeEmbeds(live && live.youtube);
+
+    // Blu-ray / DVD の形態ごとに分ける（Notionの「形態共通 / 通常盤のみ / 初回盤のみ」と同じ）
+    const subs = ((live && live.subItems) || []).slice().sort(function (a, b) { return discTypePriority(a) - discTypePriority(b); });
+    const byNo = function (a, b) { return (a.no || 0) - (b.no || 0); };
+    const placed = {};
+    const sections = subs.map(function (sub) {
+      const list = allSongs.filter(function (s) { return (s.bdDvdFormat || []).indexOf(sub) !== -1; }).sort(byNo);
+      list.forEach(function (s) { placed[songKeyOf(s)] = true; });
+      return { label: 'Blu-ray / DVD ・ ' + sub.slice(name.length).replace(/^[-\s]+/, ''), songs: list };
+    }).filter(function (sec) { return sec.songs.length; });
+    let songsHtml;
+    if (sections.length) {
+      const rest = songs.filter(function (s) { return !placed[songKeyOf(s)]; });
+      if (rest.length) sections.push({ label: '映像未収録', songs: rest });
+      songsHtml = sections.map(function (sec) {
+        return '<div class="type-group"><span class="type-band">' + sec.label + '（' + sec.songs.length + '曲）</span>' +
+          sec.songs.map(function (s) { return renderListEntry(s); }).join('') + '</div>';
+      }).join('');
+    } else {
+      songsHtml = songs.length ? songs.map(function (s) { return renderListEntry(s); }).join('') : '<div class="empty">曲が見つかりません</div>';
+    }
 
     page.innerHTML = '' +
       '<header>' +
@@ -1400,7 +1450,7 @@
           '<p class="role-title">披露楽曲</p>' +
           '<p class="live-note">※実際のセトリ順ではありません。</p>' +
           '<p class="live-note">※Blu-ray / DVDの収録内容は公式ホームページを確認してください。</p>' +
-          (songs.length ? songs.map(function (s) { return renderListEntry(s); }).join('') : '<div class="empty">曲が見つかりません</div>') +
+          songsHtml +
         '</div>' +
       '</main>';
   }
@@ -1527,7 +1577,7 @@
       '<header>' +
         backLink() +
         '<div class="title-row"><span class="title-group"><h1 style="margin:0">' + song.title + '</h1>' +
-          (song.tag && song.tag.indexOf('ジュニア') !== -1 ? '<span class="junior-badge">ジュニア</span>' : '') +
+          songBadges(song) +
           '</span><div class="stream-links">' + shareButton(song.title) + '</div></div>' +
         (metaLine ? '<p class="desc">' + metaLine + '</p>' : '') +
         (tieupLine ? '<p class="desc tieup">' + tieupLine + '</p>' : '') +
@@ -1838,6 +1888,153 @@
     });
   }
 
+  // ---------- rendering: Extra（ライブ未披露曲・カレンダー） ----------
+
+  const EXTRA_TABS = [
+    { id: 'unperformed', label: 'ライブ未披露曲' },
+    { id: 'calendar', label: 'カレンダー' }
+  ];
+  let allCalendar = [];
+
+  // ライブで披露したか（別バージョンが披露されていれば披露済み。例: オンガク ← オンガク -声ver.-）
+  function isPerformed(song) {
+    if (song.live && song.live.length) return true;
+    return (song.link || []).some(function (t) {
+      const other = allSongs.find(function (x) { return x.title === t; });
+      return other && other.live && other.live.length;
+    });
+  }
+
+  function extraHeader(sub) {
+    return backLink() +
+      '<h1>Extra</h1>' +
+      '<div class="tabs page-tabs page-extra">' + EXTRA_TABS.map(function (t) {
+        return '<a class="tab-btn extra-cat-btn' + (t.id === sub ? ' active' : '') + '" href="#/extra/' + t.id + '" data-cat="' + t.id + '">' + t.label + '</a>';
+      }).join('') + '</div>';
+  }
+  function bindExtraTabs(page) {
+    page.querySelectorAll('.extra-cat-btn').forEach(function (a) {
+      a.addEventListener('click', function (e) { e.preventDefault(); updateQuery('/extra/' + a.getAttribute('data-cat')); });
+    });
+  }
+
+  function renderExtra(sub, params) {
+    if (sub === 'calendar') { renderCalendar(params); return; }
+    const kind = params.get('kind') === 'cover' ? 'cover' : 'original';
+    const songs = allSongs
+      .filter(function (s) { return matchesTab(s, kind) && !isPerformed(s); })
+      .sort(function (a, b) { return (b.no || 0) - (a.no || 0); });
+    const page = document.getElementById('page');
+    page.innerHTML = '' +
+      '<header>' + extraHeader('unperformed') +
+        '<div class="tabs sub-chips">' +
+          [['original', 'Original'], ['cover', 'Cover']].map(function (k) {
+            return '<button class="sub-chip kind-btn' + (k[0] === kind ? ' active' : '') + '" data-kind="' + k[0] + '">' + k[1] + '</button>';
+          }).join('') +
+        '</div>' +
+        '<p class="desc" style="margin-top:12px">' + songs.length + '曲</p>' +
+      '</header>' +
+      '<main>' + (songs.length ? songs.map(function (s) { return renderListEntry(s); }).join('') : '<div class="empty">見つかりません</div>') + '</main>';
+    bindExtraTabs(page);
+    page.querySelectorAll('.kind-btn').forEach(function (b) {
+      b.addEventListener('click', function () { updateQuery('/extra/unperformed?kind=' + b.getAttribute('data-kind')); });
+    });
+  }
+
+  const WEEK = ['日', '月', '火', '水', '木', '金', '土'];
+  function ymd(str) { const m = String(str || '').match(/^(\d{4})-(\d{2})-(\d{2})/); return m ? { y: +m[1], m: +m[2], d: +m[3] } : null; }
+  function dayText(p) { return p.m + '/' + p.d + '（' + WEEK[new Date(p.y, p.m - 1, p.d).getDay()] + '）'; }
+  function rangeText(start, end) {
+    const a = ymd(start), b = ymd(end);
+    if (!a) return '';
+    if (!b || (a.y === b.y && a.m === b.m && a.d === b.d)) return dayText(a);
+    return dayText(a) + '〜' + (a.y === b.y ? '' : b.y + '/') + dayText(b);
+  }
+  function isCancelled(ev) { return /^【[^】]*中止】/.test(ev.name || ''); }
+  function calKind(ev) {
+    const c = ev.category || [];
+    if (c.indexOf('リリース') !== -1) return 'release';
+    if (c.indexOf('フェスetc') !== -1) return 'fes';
+    return 'live';
+  }
+  function calLink(name) {
+    if (discByName[name]) return '#/disc/' + enc(name);
+    if (liveByName[name]) return '#/live/' + enc(name);
+    return null;
+  }
+  function calName(name, label) {
+    const href = calLink(name);
+    return href ? '<a href="' + href + '">' + (label || name) + '</a>' : (label || name);
+  }
+
+  function renderCalendar(params) {
+    const page = document.getElementById('page');
+    const tops = allCalendar.filter(function (e) { return !e.parent && e.start; });
+    const kidsOf = {};
+    allCalendar.forEach(function (e) { if (e.parent) (kidsOf[e.parent] = kidsOf[e.parent] || []).push(e); });
+
+    // 今日は何の日（リリース・フェス・各会場の日。中止は除く）
+    const now = new Date();
+    const tm = now.getMonth() + 1, td = now.getDate(), ty = now.getFullYear();
+    const md = function (p) { return p.m * 100 + p.d; };
+    const todayMd = tm * 100 + td;
+    const todays = allCalendar.filter(function (e) {
+      if (isCancelled(e) || kidsOf[e.name]) return false;
+      const a = ymd(e.start), b = ymd(e.end) || a;
+      if (!a || a.y > ty) return false;
+      return a.y === b.y ? (md(a) <= todayMd && todayMd <= md(b)) : (md(a) <= todayMd || todayMd <= md(b));
+    }).sort(function (x, y) { return x.start.localeCompare(y.start); });
+    const todayHtml = todays.length
+      ? '<div class="cal-today"><p class="cal-today-title">今日は何の日（' + tm + '/' + td + '）</p>' + todays.map(function (e) {
+          const a = ymd(e.start), ago = ty - a.y;
+          const label = e.parent ? e.name : e.name;
+          return '<div class="cal-today-row cal-' + calKind(e.parent ? (allCalendar.find(function (x) { return x.name === e.parent; }) || e) : e) + '">' +
+            '<span class="cal-date">' + a.y + (ago ? '（' + ago + '年前）' : '（今年）') + '</span>' +
+            '<span>' + calName(e.parent || e.name, label) + '</span></div>';
+        }).join('') + '</div>'
+      : '';
+
+    const years = Array.from(new Set(tops.map(function (e) { return ymd(e.start).y; }))).sort(function (a, b) { return b - a; });
+    let year = +(params.get('year') || 0);
+    if (years.indexOf(year) === -1) year = years.indexOf(ty) !== -1 ? ty : years[0];
+    const inYear = tops.filter(function (e) { return ymd(e.start).y === year; })
+      .sort(function (a, b) { return a.start.localeCompare(b.start); });
+
+    let lastMonth = 0;
+    const listHtml = inYear.map(function (e) {
+      const m = ymd(e.start).m;
+      let h = '';
+      if (m !== lastMonth) { lastMonth = m; h += '<p class="cal-month">' + m + '月</p>'; }
+      const kids = (kidsOf[e.name] || []).slice().sort(function (a, b) { return (a.start || '').localeCompare(b.start || ''); });
+      h += '<div class="cal-item cal-' + calKind(e) + (isCancelled(e) ? ' cal-cancel' : '') + '">' +
+        '<div class="cal-row"><span class="cal-date">' + rangeText(e.start, e.end) + '</span>' +
+        '<span class="cal-name">' + calName(e.name) + '</span>' +
+        ((e.category || []).length ? '<span class="junior-badge">' + e.category.join('・') + '</span>' : '') + '</div>' +
+        (kids.length ? '<div class="cal-kids">' + kids.map(function (k) {
+          const venue = k.name.replace(/^【[^】]*】\s*/, '').replace(e.name, '').trim() || k.name;
+          const tag = (k.name.match(/^【([^】]*)】/) || [])[1];
+          return '<div class="cal-kid' + (isCancelled(k) ? ' cal-cancel' : '') + '"><span class="cal-date">' + rangeText(k.start, k.end) + '</span>' +
+            '<span>' + (tag ? '<span class="cal-flag">' + tag + '</span>' : '') + venue + '</span></div>';
+        }).join('') + '</div>' : '') +
+      '</div>';
+      return h;
+    }).join('');
+
+    page.innerHTML = '' +
+      '<header>' + extraHeader('calendar') +
+        (years.length ? '<div class="tabs sub-chips">' + years.map(function (y) {
+          return '<button class="sub-chip year-btn' + (y === year ? ' active' : '') + '" data-year="' + y + '">' + y + '</button>';
+        }).join('') + '</div>' : '') +
+      '</header>' +
+      '<main>' + todayHtml +
+        (allCalendar.length ? listHtml : '<div class="empty">カレンダーのデータがまだありません<span class="mono">calendar.json の書き出しを待っています</span></div>') +
+      '</main>';
+    bindExtraTabs(page);
+    page.querySelectorAll('.year-btn').forEach(function (b) {
+      b.addEventListener('click', function () { updateQuery('/extra/calendar?year=' + b.getAttribute('data-year')); });
+    });
+  }
+
   // ---------- rendering: favorites / mylist / share ----------
 
   function renderFavorites() {
@@ -2071,6 +2268,7 @@
       renderCreditIndex(g.title, g.roles, parsed.params, '/credits/' + parts[1]);
       return;
     }
+    if (parts[0] === 'extra') { renderExtra(parts[1] || 'unperformed', parsed.params); return; }
     if (parts[0] === 'favorites') { renderFavorites(); return; }
     if (parts[0] === 'mylist') { renderMylistEditor(); return; }
     if (parts[0] === 'mylists') { renderMylistsIndex(); return; }
@@ -2126,6 +2324,10 @@
     })
     .then(function (youtube) {
       allYoutube = youtube;
+      return fetch('calendar.json').then(function (res) { return res.ok ? res.json() : []; }).catch(function () { return []; });
+    })
+    .then(function (calendar) {
+      allCalendar = Array.isArray(calendar) ? calendar : [];
 
       updateMylistIndicator();
       window.addEventListener('hashchange', route);
