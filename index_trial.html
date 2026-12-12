@@ -698,11 +698,16 @@
   .nav-go .go-youtube { border-left-color: #e2434f !important; }
   .nav-go .go-credit  { border-left-color: #4f8fd1 !important; }
   /* SONGS の選んでいるタブは黄色 */
-  .songs-tabs .tab-btn.active,
-  .member-subtabs .member-tab-btn[data-member="all"].active {
+  .songs-tabs .tab-btn.active {
     background: #f0c14b !important; color: #1b1b1e !important; border-color: #f0c14b !important;
   }
   .yt-mark { color: #e2434f; font-size: 11px; margin-right: 2px; }
+  /* 曲のYouTube・Spotify・Apple Music ボタン: ▶ を付けて色分け（メンバーカラーから） */
+  a.youtube::before, a.spotify::before, a.apple::before { content: '\25B6\FE0E'; font-size: 9px; margin-right: 5px; }
+  a.youtube { background: #e2434f !important; border-color: #e2434f !important; color: #fff !important; }
+  a.spotify { background: #5fa873 !important; border-color: #5fa873 !important; color: #fff !important; }
+  a.apple   { background: #ec6fa0 !important; border-color: #ec6fa0 !important; color: #fff !important; }
+  a.youtube:hover, a.spotify:hover, a.apple:hover { filter: brightness(0.9); }
   @media (max-width: 480px) {
     .nav-go { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
     .nav-go a { justify-content: center; padding: 6px 4px !important; font-size: 12.5px !important; }
