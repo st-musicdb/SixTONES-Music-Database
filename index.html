@@ -2069,7 +2069,6 @@
       h += '<div class="cal-item cal-' + calKind(r.kind) + (isCancelled(e) ? ' cal-cancel' : '') + '">' +
         '<div class="cal-row"><span class="cal-date">' + rangeText(e.start, e.end) + '</span>' +
         '<span class="cal-name">' + (r.yt ? '<a href="' + r.url + '" target="_blank" rel="noopener">▶︎ ' + escapeHtml(r.title) + '</a>' : calName(r.title)) + (r.no ? ' <span class="cal-no">' + r.no + '</span>' : '') +
-          (r.yt ? ' <span class="junior-badge cal-badge">' + r.badge + '</span>' : cats.length && e.label === undefined ? ' <span class="junior-badge cal-badge">' + cats.join('・') + '</span>' : '') +
           (r.sub || r.flag ? '<span class="cal-sub">' + (r.flag ? '<span class="cal-flag">' + r.flag + '</span>' : '') + r.sub + '</span>' : '') +
         '</span></div>' +
       '</div>';
