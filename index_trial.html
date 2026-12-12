@@ -682,29 +682,24 @@
     .entry-date { padding: 0 0 4px; }
   }
 
-  /* ===== トップの案内（INDEX＝ページ移動 / SONGS＝一覧の切り替え） ===== */
-  .nav-block { margin-top: 22px; --c-index: #4f7396; --c-youtube: #d61f1f; --c-credit: #a8721f; }
-  .nav-head { display: flex; align-items: baseline; gap: 10px; margin: 0 0 10px; color: var(--text) !important; }
-  .nav-hint { font-size: 11px; color: var(--text-muted); letter-spacing: 0; }
-  .nav-row { display: flex; align-items: baseline; gap: 10px; margin-top: 8px; padding-left: 10px; border-left: 3px solid var(--border); }
-  .nav-sub { flex: 0 0 6.5em; font-family: var(--mono); font-size: 12px; color: var(--text-muted); }
-  .nav-row-index   { border-left-color: var(--c-index); }
-  .nav-row-index .nav-sub { color: var(--c-index); }
-  .nav-row-youtube { border-left-color: var(--c-youtube); }
-  .nav-row-youtube .nav-sub { color: var(--c-youtube); }
-  .nav-row-credit  { border-left-color: var(--c-credit); }
-  .nav-row-credit .nav-sub { color: var(--c-credit); }
-  /* 移動するボタン: 白地に枠線＋「→」 */
-  .nav-go a { background: var(--surface) !important; color: var(--text) !important; border: 1px solid var(--border) !important; }
-  .nav-go a::after { content: '\00a0→'; color: var(--text-muted); }
-  .nav-go a:hover { border-color: var(--text) !important; background: var(--surface-hover) !important; }
-  .nav-row-youtube .nav-go a:hover { border-color: var(--c-youtube) !important; }
-  .nav-row-credit .nav-go a:hover { border-color: var(--c-credit) !important; }
-  @media (max-width: 560px) {
-    .nav-row { display: block; }
-    .nav-sub { display: block; margin-bottom: 6px; }
+  /* ===== トップ: INDEX（押すとページ移動）と SONGS（一覧の切り替え） ===== */
+  .nav-block { margin-top: 22px; }
+  .nav-head { margin: 0 0 10px; color: var(--text) !important; }
+  .nav-go a {
+    background: var(--surface) !important; color: var(--text) !important;
+    border: 1px solid var(--border) !important; border-left-width: 4px !important;
+    padding: 5px 12px 5px 10px !important; font-size: 13px !important;
   }
-  /* SONGS: 見出しのすぐ下は余白を足さない */
+  .nav-go a::after { content: '\00a0→'; color: var(--text-muted); }
+  .nav-go a:hover { background: var(--surface-hover) !important; }
+  .nav-go .go-disc, .nav-go .go-live { border-left-color: #4f7396 !important; }
+  .nav-go .go-youtube { border-left-color: #d61f1f !important; }
+  .nav-go .go-credit { border-left-color: #a8721f !important; }
+  @media (max-width: 480px) {
+    .nav-go { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+    .nav-go a { justify-content: center; padding: 6px 4px !important; font-size: 12.5px !important; }
+    .nav-go a::after { content: none; }
+  }
   .nav-block-songs { padding: 12px 0 0; border-top: 1px solid var(--border); margin-top: 26px; }
   .songs-tabs { padding-top: 0 !important; }
   .sub-chips { padding-top: 10px !important; }
@@ -715,11 +710,8 @@
   }
   .sub-chip:hover { color: var(--text); border-color: var(--text-muted); }
   .sub-chip.active { background: var(--ink); color: var(--ink-text); border-color: var(--ink); }
-  .filter-box { margin-top: 12px; display: grid; gap: 8px; }
-  .filter-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
-  .filter-label { font-family: var(--mono); font-size: 12px; color: var(--text-muted); width: 3em; }
-  .filter-check { font-size: 13px; display: inline-flex; align-items: center; gap: 4px; margin-right: 8px; cursor: pointer; }
-  .filter-only { margin-left: 6px; padding-left: 10px; border-left: 1px solid var(--border); }
+  .filter-row { margin-top: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; }
+  .filter-check { font-size: 13px; display: inline-flex; align-items: center; gap: 4px; cursor: pointer; }
 </style>
 </head>
 <body>
@@ -796,30 +788,25 @@
     { id: 'original', label: 'Original' },
     { id: 'unit-solo', label: 'Unit / Solo' },
     { id: 'cover', label: 'Cover' },
-    { id: 'versions', label: 'アレンジ・その他' },
+    { id: 'versions', label: 'Other' },
     { id: 'all', label: 'All' }
   ];
   // 「アレンジ・その他」の中の小分け
   const VERSION_TABS = [
-    { id: 'all', label: 'すべて' },
+    { id: 'all', label: 'All' },
     { id: 'rearrange', label: 'Rearrange' },
-    { id: 'other', label: 'Other' },
-    { id: 'instrumental', label: 'Instrumental' }
-  ];
-  // 配信の絞り込み
-  const STREAM_FILTERS = [
-    { id: 'all', label: 'すべて' },
-    { id: 'on', label: '配信中' },
-    { id: 'off', label: '未配信' }
+    { id: 'live', label: 'Live' },
+    { id: 'instrumental', label: 'Instrumental' },
+    { id: 'etc', label: 'Etc.' }
   ];
   // 前のタブのURL（?tab=streaming など）を新しい形に読み替える
   const OLD_TABS = {
     'rearrange':      { tab: 'versions', ver: 'rearrange' },
-    'other':          { tab: 'versions', ver: 'other' },
+    'other':          { tab: 'versions' },
     'instrumental':   { tab: 'versions', ver: 'instrumental' },
-    'streaming':      { tab: 'all', st: 'on' },
-    'streaming-only': { tab: 'all', st: 'on', only: '1' },
-    'no-streaming':   { tab: 'all', st: 'off' }
+    'streaming':      { tab: 'all' },
+    'streaming-only': { tab: 'versions', ver: 'live' },
+    'no-streaming':   { tab: 'all', ns: '1' }
   };
 
   const CREDIT_GROUPS = {
@@ -845,7 +832,10 @@
     if (tabId === 'rearrange') return tag.indexOf('Rearrange') !== -1;
     if (tabId === 'other') return tag.indexOf('Other') !== -1;
     if (tabId === 'cover') return tag.indexOf('Cover') !== -1;
-    if (tabId === 'versions') return tag.indexOf('Rearrange') !== -1 || tag.indexOf('Other') !== -1 || isInstrumentalTag(tag);
+    if (tabId === 'versions') return tag.indexOf('Rearrange') !== -1 || tag.indexOf('Other') !== -1 || tag.indexOf('Live') !== -1 || isInstrumentalTag(tag);
+    if (tabId === 'live') return tag.indexOf('Live') !== -1;
+    // Etc. = Other のうち Live・Rearrange・Instrumental でないもの（Interludeなど）
+    if (tabId === 'etc') return tag.indexOf('Other') !== -1 && tag.indexOf('Live') === -1 && tag.indexOf('Rearrange') === -1 && !isInstrumentalTag(tag);
     if (tabId === 'streaming-only') return tag.indexOf('配信限定') !== -1;
     if (tabId === 'streaming') {
       return tag.indexOf('配信限定') === -1 && (isOriginalTag(tag) || tag.indexOf('Rearrange') !== -1) && tag.indexOf('ストリーミング') !== -1;
@@ -857,12 +847,9 @@
     return true; // all
   }
 
-  function matchesStream(song, st, only) {
+  function isNotStreaming(song) {
     const tag = song.tag || [];
-    const on = tag.indexOf('ストリーミング') !== -1 || tag.indexOf('配信限定') !== -1;
-    if (st === 'on') return on && (!only || tag.indexOf('配信限定') !== -1);
-    if (st === 'off') return !on;
-    return true;
+    return tag.indexOf('ストリーミング') === -1 && tag.indexOf('配信限定') === -1;
   }
 
   function matchesMember(song, member) {
@@ -1112,6 +1099,7 @@
     const tieupLine = tieupNames(song);
     const badgeLine = soloUnitLine(song);
     const isJunior = song.tag && song.tag.indexOf('ジュニア') !== -1;
+    const isDigitalOnly = song.tag && song.tag.indexOf('配信限定') !== -1;
 
     const creditRows = [];
     const musicLinks = joinLinks(song.music, personLink);
@@ -1131,7 +1119,8 @@
         '<div class="entry-body">' +
         '<div class="title-row">' +
           '<span class="title-group"><a class="title-link" href="' + songLink(song) + '">' + song.title + '</a>' +
-          (isJunior ? '<span class="junior-badge">ジュニア</span>' : '') + '</span>' +
+          (isJunior ? '<span class="junior-badge">ジュニア</span>' : '') +
+          (isDigitalOnly ? '<span class="junior-badge">配信限定</span>' : '') + '</span>' +
           (streamLinks.length ? '<div class="stream-links">' + streamLinks.join('') + '</div>' : '') +
         '</div>' +
         (badgeLine ? '<div class="badge-row">' + badgeLine + '</div>' : '') +
@@ -1158,22 +1147,19 @@
     if (!TABS.some(function (t) { return t.id === tab; })) tab = 'original';
     const member = tab === 'unit-solo' ? (params.get('member') || 'all') : 'all';
     const ver = tab === 'versions' ? (params.get('ver') || old.ver || 'all') : 'all';
-    const st = params.get('st') || old.st || 'all';
-    const only = st === 'on' && (params.get('only') || old.only) === '1';
+    const ns = (params.get('ns') || old.ns) === '1';
     const wantPV = params.get('pv') === '1';
     const wantMV = params.get('mv') === '1';
 
     // 今の状態から、一部だけ変えたURLを作る
     function listHash(change) {
-      const v = { tab: tab, member: member, ver: ver, st: st, only: only ? '1' : '', pv: wantPV ? '1' : '', mv: wantMV ? '1' : '', sort: sort };
+      const v = { tab: tab, member: member, ver: ver, ns: ns ? '1' : '', pv: wantPV ? '1' : '', mv: wantMV ? '1' : '', sort: sort };
       Object.keys(change || {}).forEach(function (k) { v[k] = change[k]; });
       if (change && change.tab && change.tab !== tab) { v.member = 'all'; v.ver = 'all'; }
-      if (v.st !== 'on') v.only = '';
       const q = ['tab=' + v.tab];
       if (v.tab === 'unit-solo' && v.member !== 'all') q.push('member=' + enc(v.member));
       if (v.tab === 'versions' && v.ver !== 'all') q.push('ver=' + v.ver);
-      if (v.st !== 'all') q.push('st=' + v.st);
-      if (v.only) q.push('only=1');
+      if (v.ns) q.push('ns=1');
       if (v.pv) q.push('pv=1');
       if (v.mv) q.push('mv=1');
       q.push('sort=' + v.sort);
@@ -1186,7 +1172,7 @@
     });
     const tabbed = sorted.filter(function (s) {
       return matchesTab(s, tab) && matchesMember(s, member) &&
-        (ver === 'all' || matchesTab(s, ver)) && matchesStream(s, st, only) &&
+        (ver === 'all' || matchesTab(s, ver)) && (!ns || isNotStreaming(s)) &&
         (!wantPV || songHasVideoTag(s, 'Performance')) && (!wantMV || songHasVideoTag(s, 'Music Video'));
     });
 
@@ -1210,17 +1196,10 @@
       : '';
 
     const filterHtml = '' +
-      '<div class="filter-box">' +
-        '<div class="filter-row"><span class="filter-label">配信</span>' +
-          STREAM_FILTERS.map(function (f) {
-            return '<button class="sub-chip st-btn' + (f.id === st ? ' active' : '') + '" data-st="' + f.id + '">' + f.label + '</button>';
-          }).join('') +
-          (st === 'on' ? '<label class="filter-check filter-only"><input type="checkbox" id="filter-only"' + (only ? ' checked' : '') + '> 配信限定だけ</label>' : '') +
-        '</div>' +
-        '<div class="filter-row"><span class="filter-label">動画</span>' +
-          '<label class="filter-check"><input type="checkbox" id="filter-performance"' + (wantPV ? ' checked' : '') + '> Performanceあり</label>' +
-          '<label class="filter-check"><input type="checkbox" id="filter-mv"' + (wantMV ? ' checked' : '') + '> MVあり</label>' +
-        '</div>' +
+      '<div class="filter-row">' +
+        '<label class="filter-check"><input type="checkbox" id="filter-performance"' + (wantPV ? ' checked' : '') + '> Performance</label>' +
+        '<label class="filter-check"><input type="checkbox" id="filter-mv"' + (wantMV ? ' checked' : '') + '> MV</label>' +
+        '<label class="filter-check"><input type="checkbox" id="filter-ns"' + (ns ? ' checked' : '') + '> 未配信</label>' +
       '</div>';
 
     const page = document.getElementById('page');
@@ -1240,26 +1219,16 @@
           '</ul>' +
         '</div>' +
         '<div class="nav-block nav-block-index">' +
-          '<p class="nav-label nav-head">INDEX<span class="nav-hint">押すとページへ移動</span></p>' +
-          '<div class="nav-row nav-row-index"><span class="nav-sub">Disc・Live</span>' +
-            '<nav class="site-nav nav-go">' +
-              '<a href="#/discs">Disc</a>' +
-              '<a href="#/lives">Live</a>' +
-            '</nav></div>' +
-          '<div class="nav-row nav-row-youtube"><span class="nav-sub">YouTube</span>' +
-            '<nav class="site-nav nav-go">' +
-              YOUTUBE_CATEGORIES.map(function (c) { return '<a href="#/youtube/' + c.id + '">' + c.label + '</a>'; }).join('') +
-            '</nav></div>' +
-          '<div class="nav-row nav-row-credit"><span class="nav-sub">Credit</span>' +
-            '<nav class="site-nav nav-go">' +
-              '<a href="#/credits/song-writer">Music / Lyrics / Arrangement</a>' +
-              '<a href="#/credits/movie-director">Movie Director</a>' +
-              '<a href="#/credits/choreographer">Choreographer</a>' +
-              '<a href="#/credits/musician-chorus">Musician / Chorus</a>' +
-            '</nav></div>' +
+          '<p class="nav-label nav-head">INDEX</p>' +
+          '<nav class="site-nav nav-go">' +
+            '<a class="go-disc" href="#/discs">Disc</a>' +
+            '<a class="go-live" href="#/lives">Live</a>' +
+            '<a class="go-youtube" href="#/youtube/mv">YouTube</a>' +
+            '<a class="go-credit" href="#/credits/song-writer">Credit</a>' +
+          '</nav>' +
         '</div>' +
         '<div class="nav-block nav-block-songs">' +
-          '<p class="nav-label nav-head">SONGS<span class="nav-hint">押すと下の一覧が切り替わる</span></p>' +
+          '<p class="nav-label nav-head">SONGS</p>' +
           '<div class="tabs songs-tabs">' + TABS.map(function (t) {
             return '<button class="tab-btn' + (t.id === tab ? ' active' : '') + '" data-tab="' + t.id + '">' + t.label + '</button>';
           }).join('') + '</div>' +
@@ -1307,11 +1276,9 @@
     page.querySelectorAll('.ver-btn').forEach(function (btn) {
       btn.addEventListener('click', function () { updateQuery(listHash({ ver: btn.getAttribute('data-ver') })); });
     });
-    page.querySelectorAll('.st-btn').forEach(function (btn) {
-      btn.addEventListener('click', function () { updateQuery(listHash({ st: btn.getAttribute('data-st') })); });
+    document.getElementById('filter-ns').addEventListener('change', function () {
+      updateQuery(listHash({ ns: this.checked ? '1' : '' }));
     });
-    const onlyBox = document.getElementById('filter-only');
-    if (onlyBox) onlyBox.addEventListener('change', function () { updateQuery(listHash({ only: onlyBox.checked ? '1' : '' })); });
     document.getElementById('filter-performance').addEventListener('change', function () {
       updateQuery(listHash({ pv: this.checked ? '1' : '' }));
     });
@@ -1651,6 +1618,25 @@
       return sort === 'asc' ? diff : -diff;
     });
     renderIndexPage(title, list, 'person', { sort: sort, hashBase: hashBase });
+    const h1 = document.querySelector('#page header h1');
+    if (h1) {
+      h1.textContent = 'Credit';
+      const tabs = document.createElement('div');
+      tabs.className = 'tabs';
+      tabs.innerHTML = Object.keys(CREDIT_GROUPS).map(function (id) {
+        const active = '/credits/' + id === hashBase;
+        return '<a class="tab-btn credit-cat-btn' + (active ? ' active' : '') + '" href="#/credits/' + id + '" data-cat="' + id + '">' + CREDIT_GROUPS[id].title + '</a>';
+      }).join('');
+      h1.parentNode.insertBefore(tabs, h1.nextSibling.nextSibling);
+      const sortBtn = document.getElementById('index-sort-toggle');
+      if (sortBtn) sortBtn.style.marginTop = '12px';
+      tabs.querySelectorAll('.credit-cat-btn').forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          updateQuery('/credits/' + a.getAttribute('data-cat') + '?sort=' + sort);
+        });
+      });
+    }
   }
 
   function renderDiscsIndex(params) {
@@ -1799,7 +1785,7 @@
     page.innerHTML = '' +
       '<header>' +
         backLink() +
-        '<h1>YouTube: ' + cat.label + '</h1>' +
+        '<h1>YouTube</h1>' +
         '<p class="desc">' + videos.length + '本</p>' +
         '<div class="tabs">' + YOUTUBE_CATEGORIES.map(function (c) {
           return '<a class="tab-btn yt-cat-btn' + (c.id === cat.id ? ' active' : '') + '" href="#/youtube/' + c.id + '" data-cat="' + c.id + '">' + c.label + '</a>';
