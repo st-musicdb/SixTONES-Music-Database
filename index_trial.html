@@ -721,6 +721,8 @@
   .cal-item.cal-tv { border-left-color: #5b9bd5; }
   .cal-item.cal-movie { border-left-color: var(--text); }
   .cal-item.cal-all { border-left-color: transparent; border-image: linear-gradient(#5b9bd5, #f0c14b, #e05a4f, #ec6fa0, var(--text), #5fa873) 1; }
+  .cal-badge { display: inline-block; vertical-align: 2px; margin: 0 0 0 6px; font-size: 11px; padding: 1px 6px; }
+  .cal-no { font-family: var(--mono); font-size: 13px; color: var(--text-muted); margin-left: 4px; }
   .cal-sub { display: block; font-size: 13px; color: var(--text-muted); margin-top: 2px; }
   .cal-item.cal-web { border-left-color: #e05a4f; }
   .cal-item.cal-other { border-left-color: #8a8a8a; }
@@ -1971,7 +1973,7 @@
     ['web', 'WEB', ['WEB']],
     ['release', 'リリース', ['リリース']],
     ['movie', '映画・ドラマ', ['映画', 'ドラマ']],
-    ['live', '出演', ['スタジアム', 'ドーム', 'アリーナ・ホール', '舞台', 'フェスetc']]
+    ['live', '出演', ['ライブ', '舞台']]
   ];
   function calKind(ev) {
     const c = ev.category || [];
@@ -1981,6 +1983,7 @@
     if (c.indexOf('結成日') !== -1) return 'all';
     return 'other';
   }
+  function escapeHtml(t) { return String(t || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function calLink(name) {
     if (discByName[name]) return '#/disc/' + enc(name);
     if (liveByName[name]) return '#/live/' + enc(name);
@@ -2011,13 +2014,22 @@
       if (!e.parent && e.end && (new Date(e.end) - new Date(e.start)) / 86400000 > 31) b = a;
       return a.y === b.y ? (md(a) <= todayMd && todayMd <= md(b)) : (md(a) <= todayMd || todayMd <= md(b));
     }).sort(function (x, y) { return x.start.localeCompare(y.start); });
-    const todayHtml = todays.length
-      ? '<div class="cal-today"><p class="cal-today-title">今日は何の日（' + tm + '/' + td + '）</p>' + todays.map(function (e) {
-          const a = ymd(e.start), ago = ty - a.y;
-          const label = e.parent ? e.name : e.name;
-          return '<div class="cal-today-row cal-' + calKind(e.parent ? (allCalendar.find(function (x) { return x.name === e.parent; }) || e) : e) + '">' +
+    const jstDate = function (iso) { const d = new Date(new Date(iso).getTime() + 9 * 3600000); return d.toISOString().slice(0, 10); };
+    const todayItems = todays.map(function (e) {
+      return { start: e.start, o: e.label !== undefined ? 2 : 0, kind: calKind(e.parent ? (allCalendar.find(function (x) { return x.name === e.parent; }) || e) : e), html: calName(e.parent || e.name, e.name) };
+    });
+    allYoutube.forEach(function (v) {
+      if (!v.publishedAt) return;
+      const d = jstDate(v.publishedAt), a = ymd(d);
+      if (a && a.y <= ty && md(a) === todayMd) todayItems.push({ start: d, o: 1, kind: 'web', html: '<a href="' + v.url + '" target="_blank" rel="noopener">▶︎ ' + escapeHtml(v.title) + '</a>' });
+    });
+    todayItems.sort(function (x, y) { return x.start.localeCompare(y.start) || x.o - y.o; });
+    const todayHtml = todayItems.length
+      ? '<div class="cal-today"><p class="cal-today-title">今日は何の日（' + tm + '/' + td + '）</p>' + todayItems.map(function (it) {
+          const a = ymd(it.start), ago = ty - a.y;
+          return '<div class="cal-today-row cal-' + it.kind + '">' +
             '<span class="cal-date">' + a.y + (ago ? '（' + ago + '年前）' : '（今年）') + '</span>' +
-            '<span>' + calName(e.parent || e.name, label) + '</span></div>';
+            '<span>' + it.html + '</span></div>';
         }).join('') + '</div>'
       : '';
 
@@ -2029,14 +2041,23 @@
     allCalendar.forEach(function (k) {
       if (!k.parent || !k.start) return;
       const par = parentByName[k.parent] || k;
-      const sub = k.label !== undefined ? k.label : k.name.replace(/^【[^】]*】\s*/, '').replace(k.parent, '').trim();
-      rows.push({ ev: k, kind: par, title: k.parent, sub: sub, flag: (k.name.match(/^【([^】]*)】/) || [])[1] });
+      let sub = k.label !== undefined ? k.label : k.name.replace(/^【[^】]*】\s*/, '').replace(k.parent, '').trim();
+      // 番組の回数（#12）はタイトルの横に出す
+      const no = k.label !== undefined ? (sub.match(/^(#\d+)\s*/) || [])[1] : null;
+      if (no) sub = sub.replace(/^#\d+\s*/, '');
+      rows.push({ ev: k, kind: par, title: k.parent, no: no, sub: sub, flag: (k.name.match(/^【([^】]*)】/) || [])[1] });
     });
+    // YouTubeの公開日（日本時間の日付）も1本ずつ入れる
+    allYoutube.forEach(function (v) {
+      if (!v.publishedAt) return;
+      rows.push({ ev: { start: jstDate(v.publishedAt), name: v.title }, kind: { category: ['WEB'] }, title: v.title, url: v.url, yt: true, badge: (v.tag || []).join('・') || 'YouTube', sub: '' });
+    });
+    const order = function (r) { return r.ev.label !== undefined ? 2 : r.yt ? 1 : 0; }; // 同じ日は「その他 → YouTube → 番組の回」
     const years = Array.from(new Set(rows.map(function (r) { return ymd(r.ev.start).y; }))).sort(function (a, b) { return b - a; });
     let year = +(params.get('year') || 0);
     if (years.indexOf(year) === -1) year = years.indexOf(ty) !== -1 ? ty : years[0];
     const inYear = rows.filter(function (r) { return ymd(r.ev.start).y === year; })
-      .sort(function (a, b) { return a.ev.start.localeCompare(b.ev.start) || a.title.localeCompare(b.title); });
+      .sort(function (a, b) { return a.ev.start.localeCompare(b.ev.start) || order(a) - order(b) || a.title.localeCompare(b.title); });
 
     let lastMonth = 0;
     const listHtml = inYear.map(function (r) {
@@ -2047,10 +2068,10 @@
       const cats = r.kind.category || [];
       h += '<div class="cal-item cal-' + calKind(r.kind) + (isCancelled(e) ? ' cal-cancel' : '') + '">' +
         '<div class="cal-row"><span class="cal-date">' + rangeText(e.start, e.end) + '</span>' +
-        '<span class="cal-name">' + calName(r.title) +
+        '<span class="cal-name">' + (r.yt ? '<a href="' + r.url + '" target="_blank" rel="noopener">▶︎ ' + escapeHtml(r.title) + '</a>' : calName(r.title)) + (r.no ? ' <span class="cal-no">' + r.no + '</span>' : '') +
+          (r.yt ? ' <span class="junior-badge cal-badge">' + r.badge + '</span>' : cats.length && e.label === undefined ? ' <span class="junior-badge cal-badge">' + cats.join('・') + '</span>' : '') +
           (r.sub || r.flag ? '<span class="cal-sub">' + (r.flag ? '<span class="cal-flag">' + r.flag + '</span>' : '') + r.sub + '</span>' : '') +
-        '</span>' +
-        (cats.length && e.label === undefined ? '<span class="junior-badge">' + cats.join('・') + '</span>' : '') + '</div>' +
+        '</span></div>' +
       '</div>';
       return h;
     }).join('');
