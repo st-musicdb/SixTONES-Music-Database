@@ -30,9 +30,7 @@
     "name": "SixTONES結成",
     "start": "2015-05-01",
     "end": null,
-    "category": [
-      "結成日"
-    ],
+    "category": [],
     "parent": null
   },
   {
@@ -202,7 +200,7 @@
     "start": "2017-03-24",
     "end": "2017-03-26",
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": "ジャニーズJr.祭り 2017"
   },
@@ -211,7 +209,7 @@
     "start": "2017-03-24",
     "end": "2017-05-03",
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": null
   },
@@ -220,25 +218,16 @@
     "start": "2017-04-08",
     "end": "2017-04-09",
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": "ジャニーズJr.祭り 2017"
-  },
-  {
-    "name": "ジャニーズ大運動会2017 東京ドーム",
-    "start": "2017-04-16",
-    "end": null,
-    "category": [
-      "ドーム"
-    ],
-    "parent": "ジャニーズ大運動会 2017"
   },
   {
     "name": "ジャニーズ大運動会 2017",
     "start": "2017-04-16",
     "end": null,
     "category": [
-      "ドーム"
+      "ライブ"
     ],
     "parent": null
   },
@@ -247,7 +236,7 @@
     "start": "2017-05-03",
     "end": null,
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": "ジャニーズJr.祭り 2017"
   },
@@ -301,7 +290,7 @@
     "start": "2017-10-07",
     "end": "2017-10-09",
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": "少年たち LIVE 2017"
   },
@@ -310,7 +299,7 @@
     "start": "2017-10-07",
     "end": "2017-10-17",
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": null
   },
@@ -319,7 +308,7 @@
     "start": "2017-10-11",
     "end": null,
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": "少年たち LIVE 2017"
   },
@@ -328,7 +317,7 @@
     "start": "2017-10-13",
     "end": null,
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": "少年たち LIVE 2017"
   },
@@ -337,7 +326,7 @@
     "start": "2017-10-17",
     "end": null,
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": "少年たち LIVE 2017"
   },
@@ -373,7 +362,7 @@
     "start": "2017-12-31",
     "end": null,
     "category": [
-      "ドーム"
+      "ライブ"
     ],
     "parent": null
   },
@@ -400,7 +389,7 @@
     "start": "2018-02-23",
     "end": "2018-02-25",
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": "ジャニーズJr.祭り 2018"
   },
@@ -409,7 +398,7 @@
     "start": "2018-02-23",
     "end": "2018-03-27",
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": null
   },
@@ -427,7 +416,7 @@
     "start": "2018-03-24",
     "end": null,
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": "ジャニーズJr.祭り 2018"
   },
@@ -436,7 +425,7 @@
     "start": "2018-03-26",
     "end": null,
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": "ジャニーズJr.祭り 2018"
   },
@@ -445,7 +434,7 @@
     "start": "2018-03-27",
     "end": null,
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": "ジャニーズJr.祭り 2018"
   },
@@ -483,7 +472,7 @@
     "start": "2018-07-28",
     "end": "2018-08-04",
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": "Summer Paradise 2018"
   },
@@ -492,7 +481,7 @@
     "start": "2018-07-28",
     "end": "2018-08-29",
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": null
   },
@@ -511,7 +500,7 @@
     "start": "2018-08-28",
     "end": "2018-08-29",
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": "Summer Paradise 2018"
   },
@@ -565,7 +554,7 @@
     "start": "2018-12-11",
     "end": null,
     "category": [
-      "フェスetc"
+      "ライブ"
     ],
     "parent": null
   },
@@ -574,7 +563,7 @@
     "start": "2018-12-31",
     "end": null,
     "category": [
-      "ドーム"
+      "ライブ"
     ],
     "parent": null
   },
@@ -583,7 +572,7 @@
     "start": "2019-03-17",
     "end": null,
     "category": [
-      "フェスetc"
+      "ライブ"
     ],
     "parent": null
   },
@@ -592,7 +581,7 @@
     "start": "2019-03-21",
     "end": "2019-05-02",
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": null
   },
@@ -709,7 +698,7 @@
     "start": "2019-08-08",
     "end": null,
     "category": [
-      "ドーム"
+      "ライブ"
     ],
     "parent": null
   },
@@ -756,7 +745,7 @@
     "start": "2019-10-09",
     "end": "2019-12-23",
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": null
   },
@@ -912,7 +901,7 @@
     "start": "2019-12-31",
     "end": null,
     "category": [
-      "ドーム"
+      "ライブ"
     ],
     "parent": null
   },
@@ -930,7 +919,7 @@
     "start": "2020-01-04",
     "end": "2020-09-20",
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": null
   },
@@ -956,7 +945,7 @@
     "start": "2020-01-11",
     "end": null,
     "category": [
-      "フェスetc"
+      "ライブ"
     ],
     "parent": null
   },
@@ -969,6 +958,13 @@
     ],
     "parent": "らじらー！サタデー",
     "label": "森本・田中"
+  },
+  {
+    "name": "SixTONESデビュー",
+    "start": "2020-01-22",
+    "end": null,
+    "category": [],
+    "parent": null
   },
   {
     "name": "Imitation Rain",
@@ -1666,7 +1662,7 @@
     "start": "2021-01-04",
     "end": "2021-06-27",
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": null
   },
@@ -2369,7 +2365,7 @@
     "start": "2021-12-30",
     "end": null,
     "category": [
-      "ドーム"
+      "ライブ"
     ],
     "parent": null
   },
@@ -2387,25 +2383,7 @@
     "start": "2021-12-31",
     "end": null,
     "category": [
-      "ドーム"
-    ],
-    "parent": null
-  },
-  {
-    "name": "THE FIRST TAKE Imitation Rain",
-    "start": "2022-01-01",
-    "end": null,
-    "category": [
-      "WEB"
-    ],
-    "parent": "THE FIRST TAKE"
-  },
-  {
-    "name": "THE FIRST TAKE",
-    "start": "2022-01-01",
-    "end": "2024-01-17",
-    "category": [
-      "WEB"
+      "ライブ"
     ],
     "parent": null
   },
@@ -2424,7 +2402,7 @@
     "start": "2022-01-04",
     "end": "2022-06-02",
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": null
   },
@@ -2453,15 +2431,6 @@
     ],
     "parent": "SixTONESのオールナイトニッポンサタデースペシャル",
     "label": "#93 松村&田中"
-  },
-  {
-    "name": "THE FIRST TAKE Everlasting",
-    "start": "2022-01-12",
-    "end": null,
-    "category": [
-      "WEB"
-    ],
-    "parent": "THE FIRST TAKE"
   },
   {
     "name": "SixTONESのオールナイトニッポンサタデースペシャル #94 京本&田中",
@@ -3394,7 +3363,7 @@
     "start": "2022-12-31",
     "end": null,
     "category": [
-      "ドーム"
+      "ライブ"
     ],
     "parent": null
   },
@@ -3412,7 +3381,7 @@
     "start": "2023-01-04",
     "end": "2023-03-19",
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": null
   },
@@ -3557,14 +3526,14 @@
     "label": "#36"
   },
   {
-    "name": "SixTONESのオールナイトニッポンサタデースペシャル （55時間SP内・回数外） 京本&田中",
+    "name": "SixTONESのオールナイトニッポンサタデースペシャル （55時間SP） 京本&田中",
     "start": "2023-02-18",
     "end": null,
     "category": [
       "ラジオ"
     ],
     "parent": "SixTONESのオールナイトニッポンサタデースペシャル",
-    "label": "（55時間SP内・回数外） 京本&田中"
+    "label": "（55時間SP） 京本&田中"
   },
   {
     "name": "慣声の法則 日本ガイシ スポーツプラザ ガイシホール",
@@ -3731,7 +3700,7 @@
     "start": "2023-04-15",
     "end": "2023-04-23",
     "category": [
-      "ドーム"
+      "ライブ"
     ],
     "parent": null
   },
@@ -4428,15 +4397,6 @@
     "label": "#194 森本&田中"
   },
   {
-    "name": "THE FIRST TAKE こっから",
-    "start": "2024-01-05",
-    "end": null,
-    "category": [
-      "WEB"
-    ],
-    "parent": "THE FIRST TAKE"
-  },
-  {
     "name": "SixTONESのオールナイトニッポンサタデースペシャル #195 京本&田中",
     "start": "2024-01-06",
     "end": null,
@@ -4484,15 +4444,6 @@
     ],
     "parent": "バリューの真実",
     "label": "#72"
-  },
-  {
-    "name": "THE FIRST TAKE 君がいない",
-    "start": "2024-01-17",
-    "end": null,
-    "category": [
-      "WEB"
-    ],
-    "parent": "THE FIRST TAKE"
   },
   {
     "name": "SixTONESのオールナイトニッポンサタデースペシャル #197 松村&田中",
@@ -4559,7 +4510,7 @@
     "start": "2024-02-17",
     "end": "2024-04-22",
     "category": [
-      "ドーム"
+      "ライブ"
     ],
     "parent": null
   },
@@ -4729,7 +4680,7 @@
     "start": "2024-04-10",
     "end": null,
     "category": [
-      "ドーム"
+      "ライブ"
     ],
     "parent": "WE ARE! Let's get the party STARTO!!"
   },
@@ -4738,7 +4689,7 @@
     "start": "2024-04-10",
     "end": "2024-05-30",
     "category": [
-      "ドーム"
+      "ライブ"
     ],
     "parent": null
   },
@@ -4813,7 +4764,7 @@
     "start": "2024-05-12",
     "end": null,
     "category": [
-      "フェスetc"
+      "ライブ"
     ],
     "parent": null
   },
@@ -4842,7 +4793,7 @@
     "start": "2024-05-29",
     "end": "2024-05-30",
     "category": [
-      "ドーム"
+      "ライブ"
     ],
     "parent": "WE ARE! Let's get the party STARTO!!"
   },
@@ -4901,7 +4852,7 @@
     "start": "2024-07-06",
     "end": null,
     "category": [
-      "フェスetc"
+      "ライブ"
     ],
     "parent": null
   },
@@ -5024,14 +4975,14 @@
     "parent": null
   },
   {
-    "name": "SixTONESのオールナイトニッポンサタデースペシャル #231 ゲスト回（田中）",
+    "name": "SixTONESのオールナイトニッポンサタデースペシャル #231 田中",
     "start": "2024-09-14",
     "end": null,
     "category": [
       "ラジオ"
     ],
     "parent": "SixTONESのオールナイトニッポンサタデースペシャル",
-    "label": "#231 ゲスト回（田中）"
+    "label": "#231 田中"
   },
   {
     "name": "SixTONESの今日からプロデューサーズ!",
@@ -5112,14 +5063,14 @@
     "label": "#236 松村&ジェシー"
   },
   {
-    "name": "SixTONESのオールナイトニッポンサタデースペシャル #237 ゲスト回（ジェシー）",
+    "name": "SixTONESのオールナイトニッポンサタデースペシャル #237 ジェシー",
     "start": "2024-10-26",
     "end": null,
     "category": [
       "ラジオ"
     ],
     "parent": "SixTONESのオールナイトニッポンサタデースペシャル",
-    "label": "#237 ゲスト回（ジェシー）"
+    "label": "#237 ジェシー"
   },
   {
     "name": "SixTONESのオールナイトニッポンサタデースペシャル #238 髙地&ジェシー",
@@ -5216,7 +5167,7 @@
     "start": "2024-12-31",
     "end": null,
     "category": [
-      "フェスetc"
+      "ライブ"
     ],
     "parent": null
   },
@@ -5264,7 +5215,7 @@
     "start": "2025-01-18",
     "end": null,
     "category": [
-      "フェスetc"
+      "ライブ"
     ],
     "parent": null
   },
@@ -5283,7 +5234,7 @@
     "start": "2025-01-19",
     "end": null,
     "category": [
-      "フェスetc"
+      "ライブ"
     ],
     "parent": null
   },
@@ -5292,7 +5243,7 @@
     "start": "2025-01-24",
     "end": "2025-04-14",
     "category": [
-      "ドーム"
+      "ライブ"
     ],
     "parent": null
   },
@@ -5422,7 +5373,7 @@
     "start": "2025-03-19",
     "end": null,
     "category": [
-      "フェスetc"
+      "ライブ"
     ],
     "parent": null
   },
@@ -5861,7 +5812,7 @@
     "start": "2025-08-09",
     "end": null,
     "category": [
-      "フェスetc"
+      "ライブ"
     ],
     "parent": null
   },
@@ -5890,7 +5841,7 @@
     "start": "2025-08-16",
     "end": null,
     "category": [
-      "フェスetc"
+      "ライブ"
     ],
     "parent": null
   },
@@ -6360,7 +6311,7 @@
     "start": "2025-12-31",
     "end": null,
     "category": [
-      "ドーム"
+      "ライブ"
     ],
     "parent": null
   },
@@ -6369,7 +6320,7 @@
     "start": "2025-12-31",
     "end": null,
     "category": [
-      "フェスetc"
+      "ライブ"
     ],
     "parent": null
   },
@@ -6398,7 +6349,7 @@
     "start": "2026-01-07",
     "end": "2026-06-14",
     "category": [
-      "アリーナ・ホール"
+      "ライブ"
     ],
     "parent": null
   },
@@ -7236,7 +7187,7 @@
     "start": "2026-09-19",
     "end": "2026-11-22",
     "category": [
-      "スタジアム"
+      "ライブ"
     ],
     "parent": null
   },
@@ -7358,6 +7309,15 @@
     ],
     "parent": "Golden SixTONES",
     "label": "#69"
+  },
+  {
+    "name": "MTV VMAJ 2026",
+    "start": "2026-10-29",
+    "end": null,
+    "category": [
+      "ライブ"
+    ],
+    "parent": null
   },
   {
     "name": "SixTONESのオールナイトニッポンサタデースペシャル #342 松村&田中",
