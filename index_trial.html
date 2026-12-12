@@ -692,9 +692,17 @@
   }
   .nav-go a::after { content: '\00a0→'; color: var(--text-muted); }
   .nav-go a:hover { background: var(--surface-hover) !important; }
-  .nav-go .go-disc, .nav-go .go-live { border-left-color: #4f7396 !important; }
-  .nav-go .go-youtube { border-left-color: #d61f1f !important; }
-  .nav-go .go-credit { border-left-color: #a8721f !important; }
+  /* 色は Unit / Solo のメンバーカラーから */
+  .nav-go .go-disc    { border-left-color: #ec6fa0 !important; }
+  .nav-go .go-live    { border-left-color: #5fa873 !important; }
+  .nav-go .go-youtube { border-left-color: #e2434f !important; }
+  .nav-go .go-credit  { border-left-color: #4f8fd1 !important; }
+  /* SONGS の選んでいるタブは黄色 */
+  .songs-tabs .tab-btn.active,
+  .member-subtabs .member-tab-btn[data-member="all"].active {
+    background: #f0c14b !important; color: #1b1b1e !important; border-color: #f0c14b !important;
+  }
+  .yt-mark { color: #e2434f; font-size: 11px; margin-right: 2px; }
   @media (max-width: 480px) {
     .nav-go { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
     .nav-go a { justify-content: center; padding: 6px 4px !important; font-size: 12.5px !important; }
@@ -1197,8 +1205,8 @@
 
     const filterHtml = '' +
       '<div class="filter-row">' +
-        '<label class="filter-check"><input type="checkbox" id="filter-performance"' + (wantPV ? ' checked' : '') + '> Performance</label>' +
-        '<label class="filter-check"><input type="checkbox" id="filter-mv"' + (wantMV ? ' checked' : '') + '> MV</label>' +
+        '<label class="filter-check"><input type="checkbox" id="filter-performance"' + (wantPV ? ' checked' : '') + '> <span class="yt-mark">\u25B6\uFE0E</span>Performance</label>' +
+        '<label class="filter-check"><input type="checkbox" id="filter-mv"' + (wantMV ? ' checked' : '') + '> <span class="yt-mark">\u25B6\uFE0E</span>MV</label>' +
         '<label class="filter-check"><input type="checkbox" id="filter-ns"' + (ns ? ' checked' : '') + '> 未配信</label>' +
       '</div>';
 
