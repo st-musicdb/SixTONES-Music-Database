@@ -49,7 +49,7 @@
         "title": "SixTONES – バディーズ –STory movie–",
         "url": "https://www.youtube.com/watch?v=MjsZNCn89OA",
         "tag": [
-          "Other"
+          "Music Video"
         ]
       }
     ],
@@ -504,7 +504,6 @@
     "bdDvdFormat": [],
     "live": [],
     "tag": [
-      "Other",
       "ストリーミング",
       "instrumental"
     ],
@@ -5298,7 +5297,8 @@
     "bdDvdFormat": [],
     "live": [],
     "tag": [
-      "Other"
+      "Other",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -5352,7 +5352,8 @@
     "bdDvdFormat": [],
     "live": [],
     "tag": [
-      "Other"
+      "Other",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -9231,7 +9232,8 @@
     "bdDvdFormat": [],
     "live": [],
     "tag": [
-      "Other"
+      "Other",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -9295,7 +9297,8 @@
     "bdDvdFormat": [],
     "live": [],
     "tag": [
-      "Other"
+      "Other",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -12451,7 +12454,8 @@
     "bdDvdFormat": [],
     "live": [],
     "tag": [
-      "Other"
+      "Other",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -12765,7 +12769,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -12838,7 +12843,8 @@
     "live": [],
     "tag": [
       "Other",
-      "ストリーミング"
+      "ストリーミング",
+      "Live"
     ],
     "tieup": [],
     "solo": [],
@@ -17837,7 +17843,8 @@
       "CITY"
     ],
     "discType": [
-      "マスカラ - 初回盤B"
+      "マスカラ - 初回盤B",
+      "CITY - 形態共通"
     ],
     "bdDvdFormat": [
       "Feel da CITY-形態共通",
