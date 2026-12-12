@@ -6345,6 +6345,15 @@
     "label": "#299 ジェシー&田中"
   },
   {
+    "name": "Single Collection -inSTrumentals-",
+    "start": "2026-01-07",
+    "end": null,
+    "category": [
+      "リリース"
+    ],
+    "parent": null
+  },
+  {
     "name": "MILESixTONES",
     "start": "2026-01-07",
     "end": "2026-06-14",
@@ -6379,6 +6388,15 @@
     ],
     "parent": "Golden SixTONES",
     "label": "#35"
+  },
+  {
+    "name": "Single Collection",
+    "start": "2026-01-14",
+    "end": null,
+    "category": [
+      "リリース"
+    ],
+    "parent": null
   },
   {
     "name": "SixTONESのオールナイトニッポンサタデースペシャル #301 髙地&田中",
@@ -7077,6 +7095,15 @@
     "label": "#62"
   },
   {
+    "name": "スト夏の思い出2026",
+    "start": "2026-08-19",
+    "end": null,
+    "category": [
+      "リリース"
+    ],
+    "parent": null
+  },
+  {
     "name": "SixTONESのオールナイトニッポンサタデースペシャル #332 髙地&田中",
     "start": "2026-08-22",
     "end": null,
@@ -7262,6 +7289,15 @@
     "label": "SP"
   },
   {
+    "name": "SixTONES LIVE TOUR 2026 \"MILESixTONES\"",
+    "start": "2026-10-16",
+    "end": null,
+    "category": [
+      "リリース"
+    ],
+    "parent": null
+  },
+  {
     "name": "SixTONESのオールナイトニッポンサタデースペシャル #340 ジェシー&田中",
     "start": "2026-10-17",
     "end": null,
@@ -7289,6 +7325,15 @@
       "イベント"
     ],
     "parent": "SixTONES STock"
+  },
+  {
+    "name": "LOVE SONG EP -マイオンリー-",
+    "start": "2026-10-23",
+    "end": null,
+    "category": [
+      "リリース"
+    ],
+    "parent": null
   },
   {
     "name": "SixTONESのオールナイトニッポンサタデースペシャル #341 森本&田中",
