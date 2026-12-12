@@ -701,6 +701,11 @@
   .songs-tabs .tab-btn.active {
     background: #f0c14b !important; color: #1b1b1e !important; border-color: #f0c14b !important;
   }
+  /* 各ページの選んでいるタブは INDEX と同じ色 */
+  .page-disc .tab-btn.active    { background: #ec6fa0 !important; border-color: #ec6fa0 !important; color: #fff !important; }
+  .page-live .tab-btn.active    { background: #5fa873 !important; border-color: #5fa873 !important; color: #fff !important; }
+  .page-youtube .tab-btn.active { background: #e2434f !important; border-color: #e2434f !important; color: #fff !important; }
+  .page-credit .tab-btn.active  { background: #4f8fd1 !important; border-color: #4f8fd1 !important; color: #fff !important; }
   .yt-mark { color: #e2434f; font-size: 11px; margin-right: 2px; }
   /* 曲のYouTube・Spotify・Apple Music ボタン: ▶ を付けて色分け（メンバーカラーから） */
   a.youtube::before, a.spotify::before, a.apple::before { content: '\25B6\FE0E'; font-size: 9px; margin-right: 5px; }
@@ -1594,7 +1599,7 @@
         backLink() +
         '<h1>' + title + '</h1>' +
         '<p class="desc">' + list.length + '件</p>' +
-        (hashBase ? '<button class="sort-btn" id="index-sort-toggle">' + (sort === 'asc' ? '昇順' : '降順') + ' ▾</button>' : '') +
+        (hashBase ? '<button class="sort-btn" id="index-sort-toggle">' + (sort === 'asc' ? '曲数が少ない順' : '曲数が多い順') + ' ▾</button>' : '') +
       '</header>' +
       '<main>' + (list.length
         ? '<ul class="index-list">' + list.map(function (item) {
@@ -1635,7 +1640,7 @@
     if (h1) {
       h1.textContent = 'Credit';
       const tabs = document.createElement('div');
-      tabs.className = 'tabs';
+      tabs.className = 'tabs page-tabs page-credit';
       tabs.innerHTML = Object.keys(CREDIT_GROUPS).map(function (id) {
         const active = '/credits/' + id === hashBase;
         return '<a class="tab-btn credit-cat-btn' + (active ? ' active' : '') + '" href="#/credits/' + id + '" data-cat="' + id + '">' + CREDIT_GROUPS[id].title + '</a>';
@@ -1652,8 +1657,16 @@
     }
   }
 
+  const DISC_TABS = [
+    { id: 'all', label: 'All' },
+    { id: 'single', label: 'Single', categories: ['Single'] },
+    { id: 'album', label: 'Album', categories: ['Album', 'Best Album'] },
+    { id: 'digital', label: '配信限定', categories: ['配信限定'] }
+  ];
+
   function renderDiscsIndex(params) {
     const sort = (params && params.get('sort')) || 'desc';
+    const dtab = (params && params.get('tab')) || 'all';
     const info = {};
     allSongs.forEach(function (song) {
       (song.disc || []).forEach(function (name) {
@@ -1682,11 +1695,10 @@
         backLink() +
         '<h1>Disc</h1>' +
         '<p class="desc">' + fullList.length + '件</p>' +
-        '<div class="video-filter-row">' +
-          '<label><input type="checkbox" id="filter-single"> シングル</label>' +
-          '<label><input type="checkbox" id="filter-album"> アルバム</label>' +
-        '</div>' +
-        '<button class="sort-btn" id="disc-sort-toggle" style="margin-top:12px;">' + (sort === 'asc' ? '昇順' : '降順') + ' ▾</button>' +
+        '<div class="tabs page-tabs page-disc">' + DISC_TABS.map(function (t) {
+          return '<button class="tab-btn' + (t.id === dtab ? ' active' : '') + '" data-dtab="' + t.id + '">' + t.label + '</button>';
+        }).join('') + '</div>' +
+        '<button class="sort-btn" id="disc-sort-toggle" style="margin-top:12px;">' + (sort === 'asc' ? '古い順' : '新しい順') + ' ▾</button>' +
       '</header>' +
       '<main id="disc-index-body"></main>';
 
@@ -1700,22 +1712,18 @@
       }).join('') + '</ul>';
     }
 
-    function applyFilter() {
-      const wantSingle = document.getElementById('filter-single').checked;
-      const wantAlbum = document.getElementById('filter-album').checked;
-      if (!wantSingle && !wantAlbum) { draw(fullList); return; }
-      draw(fullList.filter(function (item) {
-        if (wantSingle && item.category === 'Single') return true;
-        if (wantAlbum && (item.category === 'Album' || item.category === 'Best Album')) return true;
-        return false;
-      }));
-    }
-
-    draw(fullList);
-    document.getElementById('filter-single').addEventListener('change', applyFilter);
-    document.getElementById('filter-album').addEventListener('change', applyFilter);
+    const dt = DISC_TABS.find(function (t) { return t.id === dtab; }) || DISC_TABS[0];
+    const shown = dt.categories ? fullList.filter(function (item) { return dt.categories.indexOf(item.category) !== -1; }) : fullList;
+    draw(shown);
+    const descEl = page.querySelector('header p.desc');
+    if (descEl) descEl.textContent = shown.length + '件';
+    page.querySelectorAll('[data-dtab]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        updateQuery('/discs?tab=' + btn.getAttribute('data-dtab') + '&sort=' + sort);
+      });
+    });
     document.getElementById('disc-sort-toggle').addEventListener('click', function () {
-      updateQuery('/discs?sort=' + (sort === 'asc' ? 'desc' : 'asc'));
+      updateQuery('/discs?tab=' + dtab + '&sort=' + (sort === 'asc' ? 'desc' : 'asc'));
     });
   }
 
@@ -1744,7 +1752,7 @@
       '<header>' +
         backLink() +
         '<h1>Live</h1>' +
-        '<div class="tabs">' + LIVE_TABS.map(function (t) {
+        '<div class="tabs page-tabs page-live">' + LIVE_TABS.map(function (t) {
           return '<button class="tab-btn' + (t.id === tab ? ' active' : '') + '" data-tab="' + t.id + '">' + t.label + '</button>';
         }).join('') + '</div>' +
         '<button class="sort-btn" id="lives-sort-toggle" style="margin-top:14px;">' + (sort === 'asc' ? '古い順' : '新しい順') + ' ▾</button>' +
@@ -1800,7 +1808,7 @@
         backLink() +
         '<h1>YouTube</h1>' +
         '<p class="desc">' + videos.length + '本</p>' +
-        '<div class="tabs">' + YOUTUBE_CATEGORIES.map(function (c) {
+        '<div class="tabs page-tabs page-youtube">' + YOUTUBE_CATEGORIES.map(function (c) {
           return '<a class="tab-btn yt-cat-btn' + (c.id === cat.id ? ' active' : '') + '" href="#/youtube/' + c.id + '" data-cat="' + c.id + '">' + c.label + '</a>';
         }).join('') + '</div>' +
         '<button class="sort-btn" id="yt-sort-toggle" style="margin-top:12px;">' + (sort === 'asc' ? '投稿が古い順' : '投稿が新しい順') + ' ▾</button>' +
