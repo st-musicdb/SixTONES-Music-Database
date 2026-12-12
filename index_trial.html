@@ -708,25 +708,28 @@
   /* Live: Blu-ray / DVD の形態ごとの見出し */
   .type-group { margin-top: 14px; }
   /* カレンダー */
-  .cal-today { border: 1px solid #f0c14b; background: #fdf6e0; border-radius: 2px; padding: 10px 14px; margin: 6px 0 18px; }
+  .cal-today { border: 1px solid #f0c14b; background: #fdf6e0; color: #2b2620; border-radius: 2px; padding: 10px 14px; margin: 6px 0 18px; }
   .cal-today-title { font-family: var(--mono); font-size: 12px; margin: 0 0 6px; }
-  .cal-today-row { display: grid; grid-template-columns: 132px 1fr; gap: 10px; font-size: 14px; padding: 2px 0; }
+  .cal-today .cal-date { color: #6b6255; }
+  .cal-today a { color: inherit; }
+  .cal-today-row { display: grid; grid-template-columns: 108px 1fr; gap: 10px; font-size: 14px; padding: 2px 0; }
   .cal-month { font-family: var(--mono); font-size: 12px; color: var(--text-muted); margin: 18px 0 6px; }
   .cal-item { border-left: 4px solid var(--border); padding: 6px 0 6px 12px; margin-bottom: 6px; }
   .cal-item.cal-release { border-left-color: #ec6fa0; }
   .cal-item.cal-live { border-left-color: #5fa873; }
   .cal-item.cal-event { border-left-color: #f0c14b; }
   .cal-item.cal-tv { border-left-color: #5b9bd5; }
-  .cal-item.cal-movie { border-left-color: #e8e8e8; }
+  .cal-item.cal-movie { border-left-color: var(--text); }
+  .cal-item.cal-all { border-left-color: transparent; border-image: linear-gradient(#5b9bd5, #f0c14b, #e05a4f, #ec6fa0, var(--text), #5fa873) 1; }
+  .cal-sub { display: block; font-size: 13px; color: var(--text-muted); margin-top: 2px; }
   .cal-item.cal-web { border-left-color: #e05a4f; }
   .cal-item.cal-other { border-left-color: #8a8a8a; }
-  .cal-item.cal-cont > .cal-row .cal-date { color: #999; }
   .cal-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: #aaa; margin: 4px 0 12px; }
   .cal-legend span { border-left: 4px solid #8a8a8a; padding-left: 6px; }
   .cal-legend .cal-release { border-color: #ec6fa0; } .cal-legend .cal-live { border-color: #5fa873; }
   .cal-legend .cal-event { border-color: #f0c14b; } .cal-legend .cal-tv { border-color: #5b9bd5; }
-  .cal-legend .cal-movie { border-color: #e8e8e8; } .cal-legend .cal-web { border-color: #e05a4f; }
-  .cal-row { display: grid; grid-template-columns: 132px 1fr; align-items: baseline; gap: 4px 10px; font-size: 15px; }
+  .cal-legend .cal-movie { border-color: var(--text); } .cal-legend .cal-web { border-color: #e05a4f; }
+  .cal-row { display: grid; grid-template-columns: 108px 1fr; align-items: baseline; gap: 4px 10px; font-size: 15px; }
   .cal-row .junior-badge { grid-column: 2; justify-self: start; }
   .cal-date { font-family: var(--mono); font-size: 11.5px; color: var(--text-muted); white-space: nowrap; letter-spacing: -0.02em; }
   .cal-kids { margin-top: 4px; }
@@ -1953,7 +1956,7 @@
 
   const WEEK = ['日', '月', '火', '水', '木', '金', '土'];
   function ymd(str) { const m = String(str || '').match(/^(\d{4})-(\d{2})-(\d{2})/); return m ? { y: +m[1], m: +m[2], d: +m[3] } : null; }
-  function dayText(p) { return p.m + '/' + p.d + '(' + WEEK[new Date(p.y, p.m - 1, p.d).getDay()] + ')'; }
+  function dayText(p) { return p.m + '/' + p.d; }
   function rangeText(start, end) {
     const a = ymd(start), b = ymd(end);
     if (!a) return '';
@@ -1963,19 +1966,19 @@
   function isCancelled(ev) { return /^【[^】]*中止】/.test(ev.name || ''); }
   // 表示用の分類：出演／イベント／テレビ・ラジオ／映画・ドラマ／リリース／WEB（結成日はそのまま）
   const CAL_GROUPS = [
-    ['release', 'リリース', ['リリース']],
-    ['live', '出演', ['スタジアム', 'ドーム', 'アリーナ・ホール', '舞台', 'フェスetc']],
-    ['event', 'イベント', ['イベント']],
     ['tv', 'テレビ・ラジオ', ['テレビ', 'ラジオ']],
+    ['event', 'イベント', ['イベント']],
+    ['web', 'WEB', ['WEB']],
+    ['release', 'リリース', ['リリース']],
     ['movie', '映画・ドラマ', ['映画', 'ドラマ']],
-    ['web', 'WEB', ['WEB']]
+    ['live', '出演', ['スタジアム', 'ドーム', 'アリーナ・ホール', '舞台', 'フェスetc']]
   ];
   function calKind(ev) {
     const c = ev.category || [];
     for (let i = 0; i < CAL_GROUPS.length; i++) {
       if (CAL_GROUPS[i][2].some(function (k) { return c.indexOf(k) !== -1; })) return CAL_GROUPS[i][0];
     }
-    if (c.indexOf('結成日') !== -1) return 'live';
+    if (c.indexOf('結成日') !== -1) return 'all';
     return 'other';
   }
   function calLink(name) {
@@ -2018,42 +2021,36 @@
         }).join('') + '</div>'
       : '';
 
-    // 年ごとの並び：子ページはそれぞれの年に分け、親はその年の見出しとしても出す
-    const sortKids = function (arr) { return arr.slice().sort(function (x, y) { return (x.start || '').localeCompare(y.start || ''); }); };
+    // 予定を1件ずつにバラして日付順に並べる（子ページ・番組の回は親の名前つきで1行ずつ）
+    const parentByName = {};
+    tops.forEach(function (e) { parentByName[e.name] = e; });
     const rows = [];
-    tops.forEach(function (e) {
-      const sy = ymd(e.start).y;
-      const byYear = {};
-      (kidsOf[e.name] || []).forEach(function (k) { const ky = k.start ? ymd(k.start).y : sy; (byYear[ky] = byYear[ky] || []).push(k); });
-      const ys = new Set([sy].concat(Object.keys(byYear).map(Number)));
-      ys.forEach(function (y) {
-        const kids = sortKids(byYear[y] || []);
-        const key = y === sy ? e.start : (kids[0] ? kids[0].start : e.start);
-        rows.push({ ev: e, year: y, key: key, kids: kids, cont: y !== sy });
-      });
+    tops.forEach(function (e) { if (!kidsOf[e.name]) rows.push({ ev: e, kind: e, title: e.name, sub: '' }); });
+    allCalendar.forEach(function (k) {
+      if (!k.parent || !k.start) return;
+      const par = parentByName[k.parent] || k;
+      const sub = k.label !== undefined ? k.label : k.name.replace(/^【[^】]*】\s*/, '').replace(k.parent, '').trim();
+      rows.push({ ev: k, kind: par, title: k.parent, sub: sub, flag: (k.name.match(/^【([^】]*)】/) || [])[1] });
     });
-    const years = Array.from(new Set(rows.map(function (r) { return r.year; }))).sort(function (a, b) { return b - a; });
+    const years = Array.from(new Set(rows.map(function (r) { return ymd(r.ev.start).y; }))).sort(function (a, b) { return b - a; });
     let year = +(params.get('year') || 0);
     if (years.indexOf(year) === -1) year = years.indexOf(ty) !== -1 ? ty : years[0];
-    const inYear = rows.filter(function (r) { return r.year === year; })
-      .sort(function (a, b) { return a.key.localeCompare(b.key); });
+    const inYear = rows.filter(function (r) { return ymd(r.ev.start).y === year; })
+      .sort(function (a, b) { return a.ev.start.localeCompare(b.ev.start) || a.title.localeCompare(b.title); });
 
     let lastMonth = 0;
     const listHtml = inYear.map(function (r) {
       const e = r.ev;
-      const m = ymd(r.key).m;
+      const m = ymd(e.start).m;
       let h = '';
       if (m !== lastMonth) { lastMonth = m; h += '<p class="cal-month">' + m + '月</p>'; }
-      h += '<div class="cal-item cal-' + calKind(e) + (isCancelled(e) ? ' cal-cancel' : '') + (r.cont ? ' cal-cont' : '') + '">' +
-        '<div class="cal-row"><span class="cal-date">' + (r.cont ? '（続き）' : rangeText(e.start, e.end)) + '</span>' +
-        '<span class="cal-name">' + calName(e.name) + '</span>' +
-        (!r.cont && (e.category || []).length ? '<span class="junior-badge">' + e.category.join('・') + '</span>' : '') + '</div>' +
-        (r.kids.length ? '<div class="cal-kids">' + r.kids.map(function (k) {
-          const venue = k.name.replace(/^【[^】]*】\s*/, '').replace(e.name, '').trim();
-          const tag = (k.name.match(/^【([^】]*)】/) || [])[1];
-          return '<div class="cal-kid' + (isCancelled(k) ? ' cal-cancel' : '') + '"><span class="cal-date">' + rangeText(k.start, k.end) + '</span>' +
-            '<span>' + (tag ? '<span class="cal-flag">' + tag + '</span>' : '') + venue + '</span></div>';
-        }).join('') + '</div>' : '') +
+      const cats = r.kind.category || [];
+      h += '<div class="cal-item cal-' + calKind(r.kind) + (isCancelled(e) ? ' cal-cancel' : '') + '">' +
+        '<div class="cal-row"><span class="cal-date">' + rangeText(e.start, e.end) + '</span>' +
+        '<span class="cal-name">' + calName(r.title) +
+          (r.sub || r.flag ? '<span class="cal-sub">' + (r.flag ? '<span class="cal-flag">' + r.flag + '</span>' : '') + r.sub + '</span>' : '') +
+        '</span>' +
+        (cats.length && e.label === undefined ? '<span class="junior-badge">' + cats.join('・') + '</span>' : '') + '</div>' +
       '</div>';
       return h;
     }).join('');
