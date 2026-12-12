@@ -30,7 +30,9 @@
     "name": "SixTONES結成",
     "start": "2015-05-01",
     "end": null,
-    "category": [],
+    "category": [
+      "記念日"
+    ],
     "parent": null
   },
   {
@@ -73,14 +75,18 @@
     "name": "この星のHIKARI",
     "start": "2015-09-04",
     "end": null,
-    "category": [],
+    "category": [
+      "リリース"
+    ],
     "parent": null
   },
   {
     "name": "BE CRAZY",
     "start": "2015-09-04",
     "end": null,
-    "category": [],
+    "category": [
+      "リリース"
+    ],
     "parent": null
   },
   {
@@ -159,7 +165,9 @@
     "name": "IN THE STORM",
     "start": "2016-09-04",
     "end": null,
-    "category": [],
+    "category": [
+      "リリース"
+    ],
     "parent": null
   },
   {
@@ -202,7 +210,9 @@
     "name": "Amazing!!!!!!",
     "start": "2017-02-18",
     "end": null,
-    "category": [],
+    "category": [
+      "リリース"
+    ],
     "parent": null
   },
   {
@@ -299,14 +309,18 @@
     "name": "JAPONICA STYLE",
     "start": "2017-09-07",
     "end": null,
-    "category": [],
+    "category": [
+      "リリース"
+    ],
     "parent": null
   },
   {
     "name": "Beautiful Life",
     "start": "2017-09-07",
     "end": null,
-    "category": [],
+    "category": [
+      "リリース"
+    ],
     "parent": null
   },
   {
@@ -466,7 +480,9 @@
     "name": "Jungle",
     "start": "2018-03-26",
     "end": null,
-    "category": [],
+    "category": [
+      "リリース"
+    ],
     "parent": null
   },
   {
@@ -557,14 +573,18 @@
     "name": "Hysteria",
     "start": "2018-09-07",
     "end": null,
-    "category": [],
+    "category": [
+      "リリース"
+    ],
     "parent": null
   },
   {
     "name": "Night Train",
     "start": "2018-09-07",
     "end": null,
-    "category": [],
+    "category": [
+      "リリース"
+    ],
     "parent": null
   },
   {
@@ -634,7 +654,9 @@
     "name": "\"Laugh\" In the LIFE",
     "start": "2019-03-17",
     "end": null,
-    "category": [],
+    "category": [
+      "リリース"
+    ],
     "parent": null
   },
   {
@@ -650,14 +672,18 @@
     "name": "Rollin’",
     "start": "2019-03-21",
     "end": null,
-    "category": [],
+    "category": [
+      "リリース"
+    ],
     "parent": null
   },
   {
     "name": "Mr.ズドン",
     "start": "2019-03-21",
     "end": null,
-    "category": [],
+    "category": [
+      "リリース"
+    ],
     "parent": null
   },
   {
@@ -743,7 +769,9 @@
     "name": "光る、兆し",
     "start": "2019-07-08",
     "end": null,
-    "category": [],
+    "category": [
+      "リリース"
+    ],
     "parent": null
   },
   {
@@ -807,7 +835,9 @@
     "name": "RAM-PAM-PAM",
     "start": "2019-09-07",
     "end": null,
-    "category": [],
+    "category": [
+      "リリース"
+    ],
     "parent": null
   },
   {
@@ -1061,7 +1091,9 @@
     "name": "SixTONESデビュー",
     "start": "2020-01-22",
     "end": null,
-    "category": [],
+    "category": [
+      "記念日"
+    ],
     "parent": null
   },
   {
