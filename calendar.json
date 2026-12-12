@@ -70,6 +70,20 @@
     "parent": "ガムシャラ！サマーステーション"
   },
   {
+    "name": "この星のHIKARI",
+    "start": "2015-09-04",
+    "end": null,
+    "category": [],
+    "parent": null
+  },
+  {
+    "name": "BE CRAZY",
+    "start": "2015-09-04",
+    "end": null,
+    "category": [],
+    "parent": null
+  },
+  {
     "name": "少年たち 2015 日生劇場",
     "start": "2015-09-04",
     "end": "2015-09-28",
@@ -142,6 +156,13 @@
     "parent": null
   },
   {
+    "name": "IN THE STORM",
+    "start": "2016-09-04",
+    "end": null,
+    "category": [],
+    "parent": null
+  },
+  {
     "name": "少年たち 危機一髪！ 日生劇場",
     "start": "2016-09-04",
     "end": "2016-09-28",
@@ -175,6 +196,13 @@
     "category": [
       "舞台"
     ],
+    "parent": null
+  },
+  {
+    "name": "Amazing!!!!!!",
+    "start": "2017-02-18",
+    "end": null,
+    "category": [],
     "parent": null
   },
   {
@@ -266,6 +294,20 @@
       "イベント"
     ],
     "parent": "サマステ〜君たちが～KING'S TREASURE"
+  },
+  {
+    "name": "JAPONICA STYLE",
+    "start": "2017-09-07",
+    "end": null,
+    "category": [],
+    "parent": null
+  },
+  {
+    "name": "Beautiful Life",
+    "start": "2017-09-07",
+    "end": null,
+    "category": [],
+    "parent": null
   },
   {
     "name": "少年たち Born TOMORROW 日生劇場",
@@ -421,6 +463,13 @@
     "parent": "ジャニーズJr.祭り 2018"
   },
   {
+    "name": "Jungle",
+    "start": "2018-03-26",
+    "end": null,
+    "category": [],
+    "parent": null
+  },
+  {
     "name": "ジャニーズJr.祭り 2018 横浜アリーナ（SixTONES単独）",
     "start": "2018-03-26",
     "end": null,
@@ -505,6 +554,20 @@
     "parent": "Summer Paradise 2018"
   },
   {
+    "name": "Hysteria",
+    "start": "2018-09-07",
+    "end": null,
+    "category": [],
+    "parent": null
+  },
+  {
+    "name": "Night Train",
+    "start": "2018-09-07",
+    "end": null,
+    "category": [],
+    "parent": null
+  },
+  {
     "name": "少年たち そして、それから… 日生劇場",
     "start": "2018-09-07",
     "end": "2018-09-28",
@@ -568,12 +631,33 @@
     "parent": null
   },
   {
+    "name": "\"Laugh\" In the LIFE",
+    "start": "2019-03-17",
+    "end": null,
+    "category": [],
+    "parent": null
+  },
+  {
     "name": "KANSAI COLLECTION 2019SPRING ＆ SUMMER",
     "start": "2019-03-17",
     "end": null,
     "category": [
       "ライブ"
     ],
+    "parent": null
+  },
+  {
+    "name": "Rollin’",
+    "start": "2019-03-21",
+    "end": null,
+    "category": [],
+    "parent": null
+  },
+  {
+    "name": "Mr.ズドン",
+    "start": "2019-03-21",
+    "end": null,
+    "category": [],
     "parent": null
   },
   {
@@ -656,6 +740,13 @@
     "label": "髙地・田中"
   },
   {
+    "name": "光る、兆し",
+    "start": "2019-07-08",
+    "end": null,
+    "category": [],
+    "parent": null
+  },
+  {
     "name": "らじらー！サタデー 京本・松村",
     "start": "2019-07-13",
     "end": null,
@@ -711,6 +802,13 @@
     ],
     "parent": "らじらー！サタデー",
     "label": "ジェシー・髙地"
+  },
+  {
+    "name": "RAM-PAM-PAM",
+    "start": "2019-09-07",
+    "end": null,
+    "category": [],
+    "parent": null
   },
   {
     "name": "少年たち To be! 日生劇場",
