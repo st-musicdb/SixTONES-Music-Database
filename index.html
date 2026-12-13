@@ -693,19 +693,19 @@
   .nav-go a::after { content: '\00a0→'; color: var(--text-muted); }
   .nav-go a:hover { background: var(--surface-hover) !important; }
   /* 色は Unit / Solo のメンバーカラーから */
-  .nav-go .go-disc    { border-left-color: #4f8fd1 !important; }
-  .nav-go .go-live    { border-left-color: #f0c14b !important; }
-  .nav-go .go-youtube { border-left-color: #e2434f !important; }
-  .nav-go .go-credit  { border-left-color: #ec6fa0 !important; }
-  .nav-go .go-tieup   { border-left-color: var(--text) !important; }
-  .nav-go .go-extra   { border-left-color: #5fa873 !important; }
-  .page-extra .tab-btn.active { background: #5fa873 !important; border-color: #5fa873 !important; color: #fff !important; }
+  .nav-go .go-disc    { border-left-color: #e2434f !important; }
+  .nav-go .go-live    { border-left-color: #ec6fa0 !important; }
+  .nav-go .go-youtube { border-left-color: var(--text) !important; }
+  .nav-go .go-credit  { border-left-color: #f0c14b !important; }
+  .nav-go .go-tieup   { border-left-color: #5fa873 !important; }
+  .nav-go .go-extra   { border-left-color: #4f8fd1 !important; }
+  .page-extra .tab-btn.active { background: #4f8fd1 !important; border-color: #4f8fd1 !important; color: #fff !important; }
   /* 各ページの選んでいるタブは INDEX と同じ色 */
-  .page-disc .tab-btn.active    { background: #4f8fd1 !important; border-color: #4f8fd1 !important; color: #fff !important; }
-  .page-live .tab-btn.active    { background: #f0c14b !important; border-color: #f0c14b !important; color: #1b1b1e !important; }
-  .page-youtube .tab-btn.active { background: #e2434f !important; border-color: #e2434f !important; color: #fff !important; }
-  .page-tieup .tab-btn.active   { background: var(--text) !important; border-color: var(--text) !important; color: var(--bg) !important; }
-  .page-credit .tab-btn.active  { background: #ec6fa0 !important; border-color: #ec6fa0 !important; color: #fff !important; }
+  .page-disc .tab-btn.active    { background: #e2434f !important; border-color: #e2434f !important; color: #fff !important; }
+  .page-live .tab-btn.active    { background: #ec6fa0 !important; border-color: #ec6fa0 !important; color: #fff !important; }
+  .page-youtube .tab-btn.active { background: var(--text) !important; border-color: var(--text) !important; color: var(--bg) !important; }
+  .page-tieup .tab-btn.active   { background: #5fa873 !important; border-color: #5fa873 !important; color: #fff !important; }
+  .page-credit .tab-btn.active  { background: #f0c14b !important; border-color: #f0c14b !important; color: #1b1b1e !important; }
   .tieup-meta { display: block; font-family: var(--mono); font-size: 12px; color: var(--text-muted); margin-top: 4px; }
   .tieup-songs { display: block; font-size: 16px; font-weight: 700; }
   .tieup-songs a { margin-right: 14px; }
@@ -715,7 +715,7 @@
   .type-group { margin-top: 14px; }
   /* カレンダー */
   .cal-today { border: 1px solid rgba(240,193,75,0.55); background: rgba(240,193,75,0.08); color: var(--text); border-radius: 2px; padding: 10px 14px; margin: 6px 0 18px; }
-  .year-btn.active { background: #5fa873 !important; border-color: #5fa873 !important; color: #fff !important; font-weight: 700; }
+  .year-btn.active { background: #4f8fd1 !important; border-color: #4f8fd1 !important; color: #fff !important; font-weight: 700; }
   .cal-today-title { font-family: var(--mono); font-size: 12px; margin: 0 0 6px; color: #f0c14b; }
   .cal-today .cal-date { color: var(--text-muted); }
   /* ライトモードだけ明るいクリーム地 */
@@ -774,7 +774,11 @@
   .sub-chip:hover { color: var(--text); border-color: var(--text-muted); }
   .sub-chip.active { background: var(--text); color: var(--bg); border-color: var(--text); font-weight: 700; }
   .filter-row { margin-top: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; }
-  .filter-check { font-size: 13px; display: inline-flex; align-items: center; gap: 4px; cursor: pointer; }
+  .filter-check { font-size: 13px; display: inline-flex; align-items: center; gap: 4px; cursor: pointer; line-height: 1; }
+  .filter-check input { margin: 0; }
+  /* ▶ は文字だとベースラインで下がるので、CSSで描いた三角にして真ん中にそろえる */
+  .filter-check .yt-mark { font-size: 0; display: inline-block; width: 0; height: 0; margin: 0 2px 0 4px;
+    border-style: solid; border-width: 5px 0 5px 8px; border-color: transparent transparent transparent #e2434f; }
 </style>
 </head>
 <body>
@@ -796,8 +800,8 @@
       <p class="footer-label">SixTONES Official</p>
       <div class="footer-links">
         <a href="https://www.sixtones.jp/" target="_blank" rel="noopener">Official Site</a>
-        <a href="https://x.com/SixTONES_SME" target="_blank" rel="noopener">X (Twitter)</a>
         <a href="https://www.youtube.com/@SixTONES_official" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://x.com/SixTONES_SME" target="_blank" rel="noopener">X (Twitter)</a>
         <a href="https://www.instagram.com/sixtones_official/" target="_blank" rel="noopener">Instagram</a>
         <a href="https://www.tiktok.com/@sixtones_sme" target="_blank" rel="noopener">TikTok</a>
       </div>
@@ -850,7 +854,6 @@
   const TABS = [
     { id: 'original', label: 'Original' },
     { id: 'unit-solo', label: 'Unit / Solo' },
-    { id: 'cover', label: 'Cover' },
     { id: 'versions', label: 'Other' },
     { id: 'all', label: 'All' }
   ];
@@ -859,6 +862,7 @@
     { id: 'all', label: 'All' },
     { id: 'rearrange', label: 'Rearrange' },
     { id: 'live', label: 'Live' },
+    { id: 'cover', label: 'Cover' },
     { id: 'instrumental', label: 'Instrumental' },
     { id: 'etc', label: 'Etc.' }
   ];
@@ -866,6 +870,7 @@
   const OLD_TABS = {
     'rearrange':      { tab: 'versions', ver: 'rearrange' },
     'other':          { tab: 'versions' },
+    'cover':          { tab: 'versions', ver: 'cover' },
     'instrumental':   { tab: 'versions', ver: 'instrumental' },
     'streaming':      { tab: 'all' },
     'streaming-only': { tab: 'versions', ver: 'live' },
@@ -895,10 +900,10 @@
     if (tabId === 'rearrange') return tag.indexOf('Rearrange') !== -1;
     if (tabId === 'other') return tag.indexOf('Other') !== -1;
     if (tabId === 'cover') return tag.indexOf('Cover') !== -1;
-    if (tabId === 'versions') return tag.indexOf('Rearrange') !== -1 || tag.indexOf('Other') !== -1 || tag.indexOf('Live') !== -1 || isInstrumentalTag(tag);
+    if (tabId === 'versions') return tag.indexOf('Rearrange') !== -1 || tag.indexOf('Other') !== -1 || tag.indexOf('Cover') !== -1 || tag.indexOf('Live') !== -1 || isInstrumentalTag(tag);
     if (tabId === 'live') return tag.indexOf('Live') !== -1;
     // Etc. = Other のうち Live・Rearrange・Instrumental でないもの（Interludeなど）
-    if (tabId === 'etc') return tag.indexOf('Other') !== -1 && tag.indexOf('Live') === -1 && tag.indexOf('Rearrange') === -1 && !isInstrumentalTag(tag);
+    if (tabId === 'etc') return tag.indexOf('Other') !== -1 && tag.indexOf('Live') === -1 && tag.indexOf('Rearrange') === -1 && tag.indexOf('Cover') === -1 && !isInstrumentalTag(tag);
     if (tabId === 'streaming-only') return tag.indexOf('配信限定') !== -1;
     if (tabId === 'streaming') {
       return tag.indexOf('配信限定') === -1 && (isOriginalTag(tag) || tag.indexOf('Rearrange') !== -1) && tag.indexOf('ストリーミング') !== -1;
