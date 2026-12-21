@@ -7638,6 +7638,36 @@
     "label": "#74"
   },
   {
+    "name": "SixTONESのオールナイトニッポンサタデースペシャル #348 森本&田中",
+    "start": "2026-12-12",
+    "end": null,
+    "category": [
+      "ラジオ"
+    ],
+    "parent": "SixTONESのオールナイトニッポンサタデースペシャル",
+    "label": "#348 森本&田中"
+  },
+  {
+    "name": "SixTONESのオールナイトニッポンサタデースペシャル #349 髙地&田中",
+    "start": "2026-12-19",
+    "end": null,
+    "category": [
+      "ラジオ"
+    ],
+    "parent": "SixTONESのオールナイトニッポンサタデースペシャル",
+    "label": "#349 髙地&田中"
+  },
+  {
+    "name": "Golden SixTONES #75",
+    "start": "2026-12-20",
+    "end": null,
+    "category": [
+      "テレビ"
+    ],
+    "parent": "Golden SixTONES",
+    "label": "#75"
+  },
+  {
     "name": "第77回NHK紅白歌合戦",
     "start": "2026-12-31",
     "end": null,
