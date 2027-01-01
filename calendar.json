@@ -5134,23 +5134,13 @@
     "label": "#232 髙地&田中"
   },
   {
-    "name": "Golden SixTONES",
+    "name": "Game of SixTONES",
     "start": "2024-09-22",
     "end": null,
     "category": [
       "テレビ"
     ],
     "parent": null
-  },
-  {
-    "name": "Golden SixTONES Game of SixTONES",
-    "start": "2024-09-22",
-    "end": null,
-    "category": [
-      "テレビ"
-    ],
-    "parent": "Golden SixTONES",
-    "label": "Game of SixTONES"
   },
   {
     "name": "SixTONESのオールナイトニッポンサタデースペシャル #233 森本&田中",
@@ -5302,14 +5292,13 @@
     "parent": null
   },
   {
-    "name": "Golden SixTONES Game of SixTONES",
+    "name": "Game of SixTONES",
     "start": "2025-01-01",
     "end": null,
     "category": [
       "テレビ"
     ],
-    "parent": "Golden SixTONES",
-    "label": "Game of SixTONES"
+    "parent": null
   },
   {
     "name": "SixTONESのオールナイトニッポンサタデースペシャル #247 松村&田中",
@@ -5467,6 +5456,15 @@
     ],
     "parent": "SixTONESのオールナイトニッポンサタデースペシャル",
     "label": "#256 松村&田中"
+  },
+  {
+    "name": "Golden SixTONES",
+    "start": "2025-03-15",
+    "end": null,
+    "category": [
+      "テレビ"
+    ],
+    "parent": null
   },
   {
     "name": "SixTONESのオールナイトニッポンサタデースペシャル #257 京本&田中",
@@ -6520,6 +6518,25 @@
     "label": "#35"
   },
   {
+    "name": "6SixTONES",
+    "start": "2026-01-12",
+    "end": null,
+    "category": [
+      "テレビ"
+    ],
+    "parent": null
+  },
+  {
+    "name": "6SixTONES #1",
+    "start": "2026-01-12",
+    "end": null,
+    "category": [
+      "テレビ"
+    ],
+    "parent": "6SixTONES",
+    "label": "#1"
+  },
+  {
     "name": "Single Collection",
     "start": "2026-01-14",
     "end": null,
@@ -6782,6 +6799,16 @@
     "label": "#44"
   },
   {
+    "name": "6SixTONES #2",
+    "start": "2026-03-31",
+    "end": null,
+    "category": [
+      "テレビ"
+    ],
+    "parent": "6SixTONES",
+    "label": "#2"
+  },
+  {
     "name": "MILESixTONES エコパアリーナ",
     "start": "2026-04-04",
     "end": "2026-04-05",
@@ -6874,6 +6901,16 @@
     ],
     "parent": "Golden SixTONES",
     "label": "#47"
+  },
+  {
+    "name": "6SixTONES #3",
+    "start": "2026-04-29",
+    "end": null,
+    "category": [
+      "テレビ"
+    ],
+    "parent": "6SixTONES",
+    "label": "#3"
   },
   {
     "name": "MILESixTONES 朱鷺メッセ 新潟コンベンションセンター",
@@ -7123,6 +7160,16 @@
     ],
     "parent": "Golden SixTONES",
     "label": "#57"
+  },
+  {
+    "name": "6SixTONES #4",
+    "start": "2026-07-16",
+    "end": null,
+    "category": [
+      "テレビ"
+    ],
+    "parent": "6SixTONES",
+    "label": "#4"
   },
   {
     "name": "SixTONESのオールナイトニッポンサタデースペシャル #327 松村&田中",
@@ -7457,6 +7504,16 @@
     "parent": "SixTONES STock"
   },
   {
+    "name": "6SixTONES #5",
+    "start": "2026-10-21",
+    "end": null,
+    "category": [
+      "テレビ"
+    ],
+    "parent": "6SixTONES",
+    "label": "#5"
+  },
+  {
     "name": "LOVE SONG EP -マイオンリー-",
     "start": "2026-10-23",
     "end": null,
@@ -7668,11 +7725,49 @@
     "label": "#75"
   },
   {
+    "name": "SixTONESのオールナイトニッポンサタデースペシャル #350 松村&田中",
+    "start": "2026-12-26",
+    "end": null,
+    "category": [
+      "ラジオ"
+    ],
+    "parent": "SixTONESのオールナイトニッポンサタデースペシャル",
+    "label": "#350 松村&田中"
+  },
+  {
+    "name": "6SixTONES #6",
+    "start": "2026-12-29",
+    "end": null,
+    "category": [
+      "テレビ"
+    ],
+    "parent": "6SixTONES",
+    "label": "#6"
+  },
+  {
+    "name": "COUNTDOWN CONCERT 2026-2027 STARTO to WORLD",
+    "start": "2026-12-31",
+    "end": null,
+    "category": [
+      "ライブ"
+    ],
+    "parent": null
+  },
+  {
     "name": "第77回NHK紅白歌合戦",
     "start": "2026-12-31",
     "end": null,
     "category": [
       "テレビ"
+    ],
+    "parent": null
+  },
+  {
+    "name": "I’MMA",
+    "start": "2027-01-27",
+    "end": null,
+    "category": [
+      "リリース"
     ],
     "parent": null
   }
