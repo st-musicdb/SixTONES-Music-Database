@@ -1,5 +1,40 @@
 [
   {
+    "name": "I’MMA - 通常盤",
+    "category": null,
+    "releaseDate": null,
+    "spotify": null,
+    "apple": null
+  },
+  {
+    "name": "I’MMA - 初回盤B",
+    "category": null,
+    "releaseDate": null,
+    "spotify": null,
+    "apple": null
+  },
+  {
+    "name": "I’MMA - 初回盤A",
+    "category": null,
+    "releaseDate": null,
+    "spotify": null,
+    "apple": null
+  },
+  {
+    "name": "I’MMA - 形態共通",
+    "category": null,
+    "releaseDate": null,
+    "spotify": null,
+    "apple": null
+  },
+  {
+    "name": "I’MMA",
+    "category": "Album",
+    "releaseDate": "2027-01-27",
+    "spotify": null,
+    "apple": null
+  },
+  {
     "name": "YOUNG OLD - 初回盤",
     "category": "BD/DVD",
     "releaseDate": "2025-10-29",
